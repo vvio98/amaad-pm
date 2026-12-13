@@ -1189,6 +1189,60 @@ html[data-theme=dark] .pcol{background:var(--shell)}
 html[data-theme=dark] .p-late{background:rgba(229,103,94,.16);color:#F29A92}
 html[data-theme=dark] .p-ok{background:rgba(76,180,135,.16);color:#7FD3AE}
 html[data-theme=dark] .p-warn{background:rgba(229,151,88,.16);color:#F2B27F}
+
+/* ===== fixed frame (desktop): the page holds still, sections scroll inside ===== */
+.h-row{display:flex;flex-direction:column;gap:16px}
+.h-side{display:flex;flex-direction:column;gap:10px}
+.h-tabs{align-self:flex-start}
+.h-tabs button em{font-style:normal;font-size:11px;background:var(--shell);border-radius:999px;padding:0 7px;color:var(--muted)}
+.h-tabs button[aria-pressed="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(26,24,51,.08)}
+.ptable.compact .pr-val,.ptable.compact .prow-h span:last-child{display:none}
+.ptable.compact .prow{grid-template-columns:minmax(190px,1.7fr) 124px 112px minmax(170px,1.7fr) 110px}
+.prow-h{position:sticky;top:0;z-index:2}
+@media (min-width:1101px) and (min-height:640px){
+  .panel-body.fixed{overflow:hidden;display:flex;flex-direction:column;padding-bottom:20px}
+  .panel-body.fixed>.view.on{display:flex;flex-direction:column;flex:1;min-height:0}
+  #v-overview .home{flex:1;min-height:0;gap:16px}
+  #v-overview .h-kpis .kpi{padding:14px 20px}
+  #v-overview .kpi b{font-size:26px}
+  .h-row{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,2.15fr) minmax(300px,1fr);gap:16px}
+  .h-main{display:flex;flex-direction:column;min-height:0}
+  .h-main .ptable{flex:1;min-height:0;overflow:auto}
+  .h-side{min-height:0;padding-bottom:12px}
+  .h-side-body{flex:1;min-height:0;overflow:auto}
+  #v-projects .page-head{margin-bottom:16px}
+  #v-projects #pgrid{flex:1;min-height:0;overflow:auto;padding:8px 4px 16px;margin:0 -4px;align-content:start}
+  #v-projects #pgrid.ptable{padding:0;margin:0;flex:0 1 auto}
+  #v-projects #pgrid.pphases{align-items:start}
+  .pp{flex:1;min-height:0;gap:14px}
+  .pp-head{display:flex;flex-direction:column;gap:12px;flex:none}
+  .pp-body{flex:1;min-height:0;overflow:auto;padding:2px 2px 8px}
+  .pp-hero{padding:14px 18px}
+  .pp-ico{width:60px;height:60px;border-radius:18px}
+  .pp-ico img{width:40px;height:40px}
+  .pp-t h1{font-size:25px}
+  .pp-t p{font-size:13.5px;margin-top:2px}
+  .pp .pf-step{padding:8px 10px 10px;gap:4px}
+  .pp-tabs a{padding:9px 14px}
+}
+@media (max-width:1100px){ .h-row{display:flex} }
+@media (max-width:1440px){ .ptable.compact .prow{grid-template-columns:minmax(160px,1.5fr) 108px 104px minmax(140px,1.5fr) 86px;gap:12px;padding:11px 14px} .ptable.compact .pmini{width:96px} }
+.h-main .ptable{overflow-x:hidden}
+.pp-act .pp-nav{margin-inline-start:6px;padding-inline-start:10px;border-inline-start:1px solid var(--line)}
+@media (min-width:1101px) and (max-height:860px){
+  .pp .pf-step span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pf-sh small{display:none}
+  .pp-hero{padding:10px 16px}
+  .pp-ico{width:50px;height:50px;border-radius:15px}
+  .pp-ico img{width:34px;height:34px}
+  .pp-t h1{font-size:22px}
+  .pp-t p{display:none}
+  #v-overview .h-top p{display:none}
+  #v-overview .h-kpis .kpi{padding:10px 18px}
+  #v-overview .kpi b{font-size:22px}
+}
+.pp-head{display:flex;flex-direction:column;gap:18px}
+.pp-body{margin-top:0}
 </style>
 </head>
 <body>
@@ -1241,13 +1295,15 @@ html[data-theme=dark] .p-warn{background:rgba(229,151,88,.16);color:#F2B27F}
                 <a class="team-stack" href="#team" id="teamStack" aria-label="فريق آماد"></a>
               </div>
               <div class="h-kpis" id="hKpis"></div>
-              <div class="h-sec">
-                <div class="h-sec-h"><b>المحفظة</b><small>المشاريع السبعة مرتبة بالأقرب تسليمًا</small><a class="more" href="#projects">كل المشاريع <svg class="ico sm" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></a></div>
-                <div class="ptable" id="hTable"></div>
-              </div>
-              <div class="h-two">
-                <div class="h-sec h-card"><div class="h-sec-h"><b>يحتاج انتباهك</b><em id="hAttnN"></em></div><div class="atts" id="hAttn"></div></div>
-                <div class="h-sec h-card"><div class="h-sec-h"><b>خلال الأسبوعين القادمين</b><a class="more" href="#calendar">التقويم <svg class="ico sm" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></a></div><div class="soon" id="hSoon"></div></div>
+              <div class="h-row">
+                <div class="h-sec h-main">
+                  <div class="h-sec-h"><b>المحفظة</b><small>مرتبة بالأقرب تسليمًا</small><a class="more" href="#projects">كل المشاريع <svg class="ico sm" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></a></div>
+                  <div class="ptable compact h-scroll" id="hTable"></div>
+                </div>
+                <div class="h-card h-side">
+                  <div class="seg h-tabs" id="hTabs"><button type="button" data-hs="att" aria-pressed="true">يحتاج انتباهك<em id="hAttnN"></em></button><button type="button" data-hs="soon" aria-pressed="false">خلال أسبوعين<em id="hSoonN"></em></button></div>
+                  <div class="h-side-body h-scroll" id="hSide"><div class="atts" id="hAttn"></div><div class="soon" id="hSoon" hidden></div></div>
+                </div>
               </div>
             </div>
           </section>
@@ -1268,7 +1324,7 @@ html[data-theme=dark] .p-warn{background:rgba(229,151,88,.16);color:#F2B27F}
           </section>
 
           <!-- PROJECT PAGE -->
-          <section class="view" id="v-project" aria-label="المشروع"><div class="pp" id="pp"></div></section>
+          <section class="view" id="v-project" aria-label="المشروع"><div class="pp"><div class="pp-head" id="ppHead"></div><div class="pp-body" id="ppBody"></div></div></section>
 
           <!-- TASKS -->
           <section class="view" id="v-tasks" aria-label="المهام">
@@ -1880,6 +1936,7 @@ function renderHome(){
   // portfolio table: most urgent first
   var rows = CLIENTS.slice().sort(function(a,b){ return a.due-b.due; });
   $('hTable').innerHTML = ptableHead() + rows.map(prowHTML).join('');
+  $('hSoonN').textContent = EVENTS.filter(function(x){ var e = new Date(TODAY); e.setDate(e.getDate()+14); return x.d>=TODAY && x.d<=e && x.k!=='اجتماع'; }).length;
   // needs attention
   var att = [], stale = daysBetween(SYNC, TODAY);
   if (stale > 7) att.push({ico:I.alert, cls:'warn', t:'بيانات نوشن تحتاج تحديث', s:'آخر تحديث لصفحات المشاريع قبل '+stale+' يومًا · '+fd(SYNC), href:'https://app.notion.com/p/41ccc3c1790480839dffd5129139ee71', ext:true});
@@ -1903,7 +1960,9 @@ function renderHome(){
   }).join('') : '<div class="empty">لا مواعيد خلال الأسبوعين القادمين.</div>';
 }
 
-/* ---------- running cards removed; calendar follows ---------- */
+$('hTabs').addEventListener('click', function(e){ var b = e.target.closest('[data-hs]'); if (!b) return;
+  Array.prototype.forEach.call(document.querySelectorAll('#hTabs button'), function(x){ x.setAttribute('aria-pressed', x===b); });
+  $('hAttn').hidden = b.dataset.hs!=='att'; $('hSoon').hidden = b.dataset.hs!=='soon'; $('hSide').scrollTop = 0; });
 /* ---------- calendar & deadlines ---------- */
 function evOn(d){ return EVENTS.filter(function(x){ return sameDay(x.d,d); }); }
 function renderCal(){
@@ -2045,17 +2104,17 @@ function renderProject(id, tab){
   if (!PTABS.some(function(t){ return t[0]===tab; })) tab = 'over';
   var i = CLIENTS.indexOf(c), prev = CLIENTS[(i-1+CLIENTS.length)%CLIENTS.length], next = CLIENTS[(i+1)%CLIENTS.length];
   var T = payT(c), ms = MEETINGS.filter(function(m){ return m.c===c.id; });
-  var h = '<div class="pp-top"><a class="pp-back" href="#projects"><svg class="ico sm flip" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>كل المشاريع</a>'+
-    '<div class="pp-nav"><a href="#p/'+prev.id+'" title="'+esc(prev.name)+'" aria-label="المشروع السابق"><svg class="ico sm flip" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><span>'+(i+1)+' / '+CLIENTS.length+'</span><a href="#p/'+next.id+'" title="'+esc(next.name)+'" aria-label="المشروع التالي">'+I.chev.replace('ico sm','ico sm flip')+'</a></div></div>';
+  var nav = '<span class="pp-nav"><a href="#p/'+prev.id+'" title="'+esc(prev.name)+'" aria-label="المشروع السابق"><svg class="ico sm flip" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a><span>'+(i+1)+' / '+CLIENTS.length+'</span><a href="#p/'+next.id+'" title="'+esc(next.name)+'" aria-label="المشروع التالي">'+I.chev.replace('ico sm','ico sm flip')+'</a></span>';
+  var h = '';
   h += '<div class="pp-hero" style="--b:'+bc(c)+'"><span class="pp-ico">'+icon(c)+'</span><div class="pp-t"><small><span class="code">'+esc(c.code)+'</span> · '+esc(c.desc)+'</small><h1>'+esc(c.name)+'</h1><p>'+esc(tx(c,'full'))+'</p></div>'+
-    '<div class="pp-act">'+pill(c.status)+'<a href="'+c.notion+'" target="_blank" rel="noopener">'+I.doc+'نوشن</a><a href="'+c.drive+'" target="_blank" rel="noopener">'+I.folder+'الدرايف</a></div></div>';
+    '<div class="pp-act">'+pill(c.status)+'<a href="'+c.notion+'" target="_blank" rel="noopener">'+I.doc+'نوشن</a><a href="'+c.drive+'" target="_blank" rel="noopener">'+I.folder+'الدرايف</a>'+nav+'</div></div>';
   h += '<div class="pf-track">'+PHASES.map(function(p,k){ var st = c.ph[k][0], line = LANG==='en' ? c.e.ph[k] : c.ph[k][1];
     return '<div class="pf-step '+stepCls(c,k+1)+' s-'+st+'"><div class="pf-sh"><i>'+ST_GLYPH[st]+'</i><b>'+p+'</b><small>'+PHASE_DEF[k]+'</small></div><span>'+esc(line)+'</span></div>'; }).join('')+'</div>';
   var counts = {tree:c.tree.length, pay:c.pay.length, out:c.outTotal, meet:ms.length, conf:c.confirm.length};
   h += '<div class="pp-tabs" role="tablist">'+PTABS.map(function(t){ return '<a role="tab" href="#p/'+c.id+(t[0]==='over'?'':'/'+t[0])+'" aria-selected="'+(tab===t[0])+'">'+t[1]+(counts[t[0]]!=null?'<em>'+counts[t[0]]+'</em>':'')+'</a>'; }).join('')+'</div>';
   var b = '';
   if (tab==='over'){
-    var evs = EVENTS.filter(function(x){ return x.c===c.id && x.d>=TODAY && x.k!=='اجتماع'; }).slice(0,5);
+    var evs = EVENTS.filter(function(x){ return x.c===c.id && x.d>=TODAY && x.k!=='اجتماع'; }).slice(0,4);
     var ks = KANBAN_ITEMS.filter(function(k){ return k.c===c.id; });
     b = '<div class="pp-grid"><div class="pp-main">'+
       '<div class="pf-where"><span>وين وصلنا</span><p>'+esc(tx(c,'where'))+'</p><small>آخر تحديث في نوشن: '+fd(SYNC)+'</small></div>'+
@@ -2093,7 +2152,7 @@ function renderProject(id, tab){
   } else {
     b = '<div class="pp-narrow"><div class="pf-conf">'+c.confirm.map(function(x,k){ return '<label class="cf"><input type="checkbox" disabled><span>'+esc(LANG==='en'?c.e.confirm[k]:x)+'</span></label>'; }).join('')+'</div><p class="pf-note">من قسم «⚠️ يحتاج تأكيد من الفريق» في صفحة المشروع بنوشن.</p></div>';
   }
-  $('pp').innerHTML = h + '<div class="pp-body">'+b+'</div>';
+  $('ppHead').innerHTML = h; $('ppBody').innerHTML = b; $('ppBody').scrollTop = 0;
 }
 /* ---------- tasks page: the phase path ---------- */
 var KCOL = ['#B9B6C6','#D9C9B6','#E2BEBA','#E59758','#1A1833'];
@@ -2268,6 +2327,7 @@ function route(){
     $('crumb').innerHTML = (p==='overview' ? '<svg class="ico sm" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>' : '') + NAMES[p];
   }
   $('stage').classList.add('wide');
+  document.querySelector('.panel-body').classList.toggle('fixed', p==='overview'||p==='projects'||p==='project');
   renderTabs();
 }
 window.addEventListener('hashchange', function(){ route(); window.scrollTo(0,0); });
@@ -2335,7 +2395,7 @@ initCapabilities();
     t.addEventListener('pointerup', function(){ drag = null; t.classList.remove('drag'); update(true); });
     list.push(update);
   }
-  function scan(){ document.querySelectorAll('.panel-body,.aside-body,.kcol,.tl-scroll').forEach(attach); attach(document.scrollingElement); list.forEach(function(u){ u(false); }); }
+  function scan(){ document.querySelectorAll('.panel-body,.aside-body,.kcol,.tl-scroll,#hTable,#hSide,#pgrid,#ppBody').forEach(attach); attach(document.scrollingElement); list.forEach(function(u){ u(false); }); }
   window.addEventListener('resize', function(){ list.forEach(function(u){ u(false); }); });
   window.addEventListener('hashchange', function(){ setTimeout(scan, 60); });
   setTimeout(scan, 100);
