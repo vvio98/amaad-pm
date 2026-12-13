@@ -548,7 +548,7 @@ img.boxed{border-radius:8px}
 .bd-phase{background:rgba(243,236,227,.06);border:1px solid rgba(243,236,227,.1);border-radius:18px;padding:14px 16px}
 .bd-phase-h{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;color:rgba(243,236,227,.6);margin-bottom:12px}
 .bd-phase-h b{font-size:15px;color:var(--orange);font-weight:700}
-.bd-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.bd-track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 .bt{display:flex;flex-direction:column;gap:8px;font-size:12px;color:rgba(243,236,227,.45)}
 .bt i{height:8px;border-radius:999px;background:rgba(243,236,227,.12)}
 .bt.done{color:rgba(243,236,227,.85)} .bt.done i{background:rgba(243,236,227,.85)}
@@ -867,6 +867,157 @@ html[data-theme=dark] .tip,html[data-theme=dark] .toast{background:#2A2840}
 
 html[dir=ltr] .f-tab{right:auto;left:0}
 html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
+
+/* ===== Notion-synced data layer (Dec 2026) ===== */
+.ic-fb{width:100%;height:100%;min-width:18px;min-height:18px;max-width:40px;max-height:40px;aspect-ratio:1;border-radius:30%;display:inline-grid;place-items:center;background:var(--tint);color:#fff;font-weight:700;font-size:12px;line-height:1}
+.code{display:inline-block;direction:ltr;unicode-bidi:isolate;font-weight:600;letter-spacing:.3px}
+.p-mute{background:var(--shell);color:var(--muted)}
+.late{color:var(--red)!important}
+a.demo{transition:background .2s}a.demo:hover{background:rgba(255,255,255,.06)}
+.bd-open{align-self:flex-start;font-size:12px;font-weight:500;padding:4px 12px;border-radius:999px;box-shadow:0 0 0 1px var(--line-2);color:var(--ink-2);white-space:nowrap;transition:background .2s}
+.bd-open:hover{background:var(--shell)}
+.bd-st{margin-inline-start:auto}
+.bd-ring small{font-size:10.5px;color:var(--soft);margin-top:2px}
+.t-status .st-legend{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px}
+.t-status .st-legend div{padding:8px 8px}
+.t-status .st-legend span{font-size:10.5px;white-space:nowrap}
+.phs{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:6px}
+.ph-col .ph-name{font-size:14px!important}
+.cal-legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.cal-legend span{display:flex;align-items:center;gap:6px}
+.cal-legend i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.feed-row i{background:#fff!important;box-shadow:0 0 0 1px var(--line)}
+.feed-row i img{width:20px;height:20px;object-fit:contain}
+.feed-note{font-size:11.5px;color:var(--soft);border-top:1px dashed var(--line-2);padding-top:12px}
+.kanban{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.kcol-sub{font-size:11.5px;color:var(--muted);margin:-8px 4px 12px}
+.kt.opp small i{background:#7A5BB0}
+.k-more{font-size:12px;color:var(--muted);text-align:center;padding:6px 0 2px}
+#tlInner{min-width:1180px}
+#tlInner .tl-days div{font-size:12.5px;font-weight:500}
+.tl-gantt{display:block!important}
+.tl-gantt .tl-bar{position:absolute;height:44px;margin:0!important}
+.tl-gantt .tl-bar i{background:#fff}
+.tl-gantt .tl-bar i img{width:16px;height:16px;object-fit:contain}
+.tl-ph{margin-inline-start:auto;font-size:11px;opacity:.8;padding-inline-start:10px}
+.s12{grid-column:span 12}
+.big small{font-size:14px;font-weight:500;color:var(--muted)}
+.muted-s{font-size:12px;color:var(--muted)}
+.big-stack{height:14px!important;margin:4px 0 12px!important}
+.st-legend.wide{grid-template-columns:repeat(5,minmax(0,1fr));margin:0 0 14px}
+.st-legend.wide b{font-size:18px}
+.orow,.prow2{display:grid;grid-template-columns:120px minmax(0,1fr) 70px;gap:12px;align-items:center;padding:7px 0;font-size:13px}
+.orow .stack,.prow2 .stack{margin:0;height:9px}
+.orow b,.prow2 b{text-align:end;font-weight:600}
+.okr-sub{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+.m-proj{display:flex;gap:6px;justify-content:center;min-height:30px;align-items:center}
+.m-proj button{width:30px;height:30px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--line);display:grid;place-items:center;transition:transform .2s var(--ease)}
+.m-proj button:hover{transform:translateY(-2px)}
+.m-proj img{width:18px;height:18px;object-fit:contain}
+.m-proj.none{color:var(--soft);font-size:12px}
+/* project file */
+body.pf-on{overflow:hidden}
+.pf{position:fixed;inset:0;z-index:80;background:rgba(17,16,34,.38);backdrop-filter:blur(3px);display:flex;justify-content:flex-start;opacity:0;transition:opacity .25s var(--ease)}
+.pf.on{opacity:1}
+.pf-in{width:min(780px,100%);height:100%;overflow:auto;background:var(--card);box-shadow:0 0 40px rgba(17,16,34,.2);padding:26px 28px 40px;transform:translateX(30px);transition:transform .3s var(--ease)}
+html[dir=ltr] .pf-in{transform:translateX(-30px)}
+.pf.on .pf-in{transform:none}
+.pf-head{display:flex;align-items:flex-start;gap:14px}
+.pf-ico{width:56px;height:56px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px var(--line);display:grid;place-items:center;flex:none}
+.pf-ico img{width:36px;height:36px;object-fit:contain}
+.pf-t{flex:1;min-width:0}
+.pf-t small{font-size:12.5px;color:var(--muted)}
+.pf-t h2{margin:2px 0 0;font-size:24px;font-weight:700;line-height:1.25}
+.pf-t p{margin:2px 0 0;color:var(--ink-2);font-size:14px}
+.pf-head .pill{margin-top:6px}
+.pf-head .circle{color:var(--ink-2)!important;box-shadow:0 0 0 1px var(--line)!important;flex:none}
+.pf-track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:22px 0 18px}
+.pf-step{border-radius:14px;background:var(--shell);padding:10px 10px 12px;display:flex;flex-direction:column;gap:6px;border-top:3px solid #E3E0DA}
+.pf-step.done{border-top-color:var(--night)}
+.pf-step.now{border-top-color:var(--orange);background:var(--orange-soft)}
+.pf-sh{display:flex;align-items:center;gap:6px}
+.pf-sh b{font-size:14px;font-weight:700}
+.pf-sh i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:700;background:#E3E0DA;color:var(--muted)}
+.pf-step.s-ok .pf-sh i{background:var(--green-soft);color:#1E6B49}
+.pf-step.s-wait .pf-sh i{background:var(--orange-soft);color:#8A4A17;box-shadow:0 0 0 1px #F0D2B4}
+.pf-step.s-warn .pf-sh i{background:var(--red-soft);color:#8E1D17}
+.pf-step span{font-size:11.5px;color:var(--ink-2);line-height:1.5}
+.pf-tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:18px;overflow-x:auto}
+.pf-tabs button{padding:10px 12px;font-size:13.5px;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;display:flex;align-items:center;gap:6px}
+.pf-tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--orange);font-weight:600}
+.pf-tabs em{font-style:normal;font-size:11px;background:var(--shell);border-radius:999px;padding:0 7px;color:var(--muted)}
+.pf-where{border-radius:16px;background:var(--shell);padding:16px 18px;margin-bottom:16px}
+.pf-where span{font-size:12px;color:var(--muted);font-weight:600}
+.pf-where p{margin:6px 0 8px;font-size:14.5px;line-height:1.8}
+.pf-where small{font-size:11.5px;color:var(--soft)}
+.pf-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fact2{border-radius:14px;box-shadow:0 0 0 1px var(--line);padding:12px 14px;display:flex;flex-direction:column;gap:3px}
+.fact2 span{font-size:12px;color:var(--muted)}
+.fact2 b{font-size:15px;font-weight:600;line-height:1.5}
+.fact2 small{font-size:11.5px;color:var(--muted)}
+.pf-links{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.pf-links a{display:flex;align-items:center;gap:8px;font-size:13px;padding:9px 14px;border-radius:12px;box-shadow:0 0 0 1px var(--line-2);transition:background .2s}
+.pf-links a:hover{background:var(--shell)}
+.pf-legend{font-size:12px;color:var(--muted);margin-bottom:10px}
+.tree{display:flex;flex-direction:column;gap:6px}
+.tn{border-radius:12px;padding:10px 12px;box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column;gap:6px}
+.tn.l1{background:var(--shell);box-shadow:none}
+.tn.l2{margin-inline-start:18px}
+.tn.l3{margin-inline-start:36px;padding:8px 12px}
+.tn-h{display:flex;align-items:center;gap:8px}
+.tn-h b{flex:1;font-size:13.5px;font-weight:600;line-height:1.5}
+.tn.l3 .tn-h b{font-weight:500}
+.tn-lv{font-size:10.5px;color:var(--muted);background:var(--card);box-shadow:0 0 0 1px var(--line);border-radius:6px;padding:1px 7px;white-space:nowrap}
+.tn-m{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted)}
+.tn-m:empty{display:none}
+.tn-m b{color:var(--ink);font-weight:600;white-space:nowrap}
+.tn .bar{height:5px}
+.pf-sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.pf-sum div{border-radius:12px;background:var(--shell);padding:10px 12px;display:flex;flex-direction:column}
+.pf-sum span{font-size:11.5px;color:var(--muted)}
+.pf-sum b{font-size:17px;font-weight:700}
+.pf-list{display:flex;flex-direction:column}
+.pf-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:14px;align-items:center;padding:10px 2px;border-bottom:1px solid var(--line);font-size:13px}
+.pf-row:last-child{border-bottom:0}
+.pr-d{color:var(--muted);font-size:12px}
+.pr-n{display:flex;align-items:center;gap:8px}
+.sw{width:10px;height:10px;border-radius:3px;background:var(--c)}
+.pf-note{font-size:12px;color:var(--muted);margin:14px 0 0}
+.pf-big{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+.pf-big b{font-size:34px;font-weight:700}
+.pf-big b small{font-size:16px;color:var(--muted);font-weight:500}
+.pf-big span{font-size:13px;color:var(--muted)}
+.pf-meet{display:flex;flex-direction:column;gap:10px}
+.mt{display:flex;gap:14px;border-radius:14px;box-shadow:0 0 0 1px var(--line);padding:12px 14px}
+.mt-d{width:46px;flex:none;text-align:center;border-inline-end:1px solid var(--line);padding-inline-end:12px}
+.mt-d b{display:block;font-size:20px;font-weight:700;line-height:1.1}
+.mt-d span{font-size:11px;color:var(--muted)}
+.mt-b{flex:1;min-width:0}
+.mt-h{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.mt-h b{font-size:13.5px;font-weight:600;line-height:1.5}
+.mt-h .chip{font-size:11px;padding:2px 9px;white-space:nowrap}
+.mt-b p{margin:6px 0 4px;font-size:12.5px;color:var(--ink-2);line-height:1.7}
+.mt-b small{font-size:12px;color:var(--muted)}
+.pf-conf{display:flex;flex-direction:column;gap:8px}
+.cf{display:flex;gap:10px;align-items:flex-start;border-radius:12px;box-shadow:0 0 0 1px var(--line);padding:11px 14px;font-size:13.5px;line-height:1.6}
+.cf input{margin-top:4px;accent-color:var(--orange)}
+html[data-theme=dark] .pf-in,html[data-theme=dark] .fact2,html[data-theme=dark] .mt{background:var(--card)}
+html[data-theme=dark] .pf-ico,html[data-theme=dark] .m-proj button,html[data-theme=dark] .feed-row i{background:#F4F2EE!important}
+html[data-theme=dark] .pf-step,html[data-theme=dark] .pf-where,html[data-theme=dark] .tn.l1,html[data-theme=dark] .pf-sum div{background:var(--shell)}
+html[data-theme=dark] .pf-step.now{background:rgba(229,151,88,.14)}
+html[data-theme=dark] .p-mute{background:rgba(255,255,255,.06)}
+@media (max-width:900px){
+  .kanban{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .pf-track{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pf-facts{grid-template-columns:minmax(0,1fr)}
+  .pf-sum{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pf-in{padding:20px 16px 32px}
+  .st-legend.wide{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .orow,.prow2{grid-template-columns:90px minmax(0,1fr) 60px}
+}
+html[lang=en] .tl-now::before{content:"Today"}
+html[data-theme=dark] .t-next .what{color:var(--ink)}
+html[data-theme=dark] .p-done{background:rgba(207,203,224,.14);color:#DCD8EC}
 </style>
 </head>
 <body>
@@ -879,7 +1030,7 @@ html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
     <div class="rail-label">القائمة</div>
     <a class="rail-btn" href="#overview" data-page="overview"><svg class="ico" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/></svg><span class="tip">نظرة عامة</span><span class="sr">نظرة عامة</span></a>
     <a class="rail-btn" href="#projects" data-page="projects"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span class="tip">المشاريع</span><span class="sr">المشاريع</span></a>
-    <a class="rail-btn" href="#tasks" data-page="tasks"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8.5 8.5l1.5 1.5 3-3M8.5 15l1.5 1.5 3-3"/></svg><span class="tip">المهام</span><span class="sr">المهام</span></a>
+    <a class="rail-btn" href="#tasks" data-page="tasks"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8.5 8.5l1.5 1.5 3-3M8.5 15l1.5 1.5 3-3"/></svg><span class="tip">مسار العمل</span><span class="sr">مسار العمل</span></a>
     <a class="rail-btn" href="#calendar" data-page="calendar"><svg class="ico" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><circle cx="8.5" cy="14.5" r="1" fill="currentColor"/><circle cx="12" cy="14.5" r="1" fill="currentColor"/></svg><span class="tip">التقويم</span><span class="sr">التقويم</span></a>
     <a class="rail-btn" href="#performance" data-page="performance"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3"/></svg><span class="tip">الأداء</span><span class="sr">الأداء</span></a>
     <a class="rail-btn" href="#goals" data-page="goals"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg><span class="tip">الأهداف</span><span class="sr">الأهداف</span></a>
@@ -902,7 +1053,7 @@ html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
           <div class="head-tools">
             <button class="tgl" type="button" id="langBtn" data-notr aria-label="Language"></button>
             <button class="tgl" type="button" id="themeBtn" aria-label="الوضع الداكن"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-            <span class="demo">بيانات توضيحية</span>
+            <a class="demo" href="https://app.notion.com/p/41ccc3c1790480839dffd5129139ee71" target="_blank" rel="noopener" id="syncTag">نوشن · آخر تحديث 25 نوفمبر</a>
             <button class="circle" type="button" aria-label="الرسائل"><svg class="ico sm" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg></button>
             <button class="circle" type="button" aria-label="التنبيهات"><svg class="ico sm" viewBox="0 0 24 24"><path d="M6 9a6 6 0 1 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg><span class="ping"></span></button>
             <button class="circle keep" type="button" aria-label="بحث"><svg class="ico sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></button>
@@ -938,6 +1089,7 @@ html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
                       <div class="bd-logo" id="badge"></div>
                       <div class="bd-name"><span class="bd-desc" id="sDesc"></span><b id="sName"></b><span class="bd-sv" id="sTags"></span></div>
                       <span id="sStatus2" class="bd-st"></span>
+                      <button type="button" class="bd-open" id="sOpen">ملف المشروع</button>
                     </div>
                     <div class="bd-phase">
                       <div class="bd-phase-h"><span>مرحلة العمل</span><b id="sPhaseName"></b></div>
@@ -973,7 +1125,7 @@ html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
           <!-- PROJECTS -->
           <section class="view" id="v-projects" aria-label="المشاريع">
             <div class="page-head">
-              <div><h1>المشاريع</h1><p>كل عملاء آماد ومرحلة كل مشروع.</p></div>
+              <div><h1>المشاريع</h1><p>المشاريع السبعة في محفظة نوشن. افتح أي مشروع لتشوف ملفه.</p></div>
               <div class="seg" id="pFilter" role="group" aria-label="تصفية المشاريع"></div>
             </div>
             <div class="pgrid" id="pgrid"></div>
@@ -982,10 +1134,10 @@ html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
           <!-- TASKS -->
           <section class="view" id="v-tasks" aria-label="المهام">
             <div class="page-head">
-              <div><h1>المهام</h1><p>على منهجية آماد: نفهم، نبتكر، ننفّذ، نقيس.</p></div>
+              <div><h1>مسار العمل</h1><p>المتابعات المفتوحة على المراحل الخمس: نتواصل، نفهم، نبتكر، ننفّذ، نقيس.</p></div>
               <div class="seg" role="group" aria-label="طريقة العرض">
                 <button type="button" data-tv="board" aria-pressed="true">اللوحة</button>
-                <button type="button" data-tv="timeline" aria-pressed="false">الجدول الزمني</button>
+                <button type="button" data-tv="timeline" aria-pressed="false">مدد العقود</button>
               </div>
             </div>
             <div id="tv-board" class="kanban"></div>
@@ -994,7 +1146,7 @@ html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
 
           <!-- CALENDAR -->
           <section class="view" id="v-calendar" aria-label="التقويم">
-            <div class="page-head"><div><h1>التقويم</h1><p>مواعيد التسليم لكل المشاريع. اضغط على أي يوم لعرض تسليماته.</p></div></div>
+            <div class="page-head"><div><h1>التقويم</h1><p>الدفعات ومواعيد التقارير ونهايات العقود والاجتماعات. اضغط على أي يوم لعرض مواعيده.</p></div></div>
             <div class="sched">
               <div class="box">
                 <div class="cal-head">
@@ -1005,9 +1157,10 @@ html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
                   </div>
                 </div>
                 <div class="cal-grid" id="calGrid"></div>
+                <div class="cal-legend" id="calLegend"></div>
               </div>
               <div>
-                <div class="dl-head"><b id="dlTitle">التسليمات القادمة</b><button type="button" id="dlReset" hidden>عرض القادمة</button></div>
+                <div class="dl-head"><b id="dlTitle">المواعيد القادمة</b><button type="button" id="dlReset" hidden>عرض القادمة</button></div>
                 <div class="dls" id="dls"></div>
               </div>
             </div>
@@ -1021,13 +1174,13 @@ html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
 
           <!-- PERFORMANCE -->
           <section class="view" id="v-performance" aria-label="الأداء">
-            <div class="page-head"><div><h1>الأداء</h1><p>مؤشرات الأداء الرئيسية لشهر نوفمبر.</p></div></div>
+            <div class="page-head"><div><h1>الأداء</h1><p>أرقام المحفظة من نوشن: العقود والدفعات والمخرجات والمشاهدات.</p></div></div>
             <div class="bento" id="perf"></div>
           </section>
 
           <!-- GOALS -->
           <section class="view" id="v-goals" aria-label="الأهداف">
-            <div class="page-head"><div><h1>الأهداف</h1><p>الأهداف والنتائج الرئيسية للربع الرابع.</p></div></div>
+            <div class="page-head"><div><h1>الأهداف</h1><p>المستهدف والمحقق لكل مسار وبرنامج، من شجرة المشاريع في نوشن.</p></div></div>
             <div id="okrs"></div>
           </section>
 
@@ -1044,16 +1197,16 @@ html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
       <!-- ============ ASIDE ============ -->
       <aside class="aside" aria-label="مهام اليوم">
         <div class="aside-tabs" role="tablist">
-          <button type="button" role="tab" aria-selected="true" data-at="today">مهام اليوم</button>
+          <button type="button" role="tab" aria-selected="true" data-at="today">المتابعات</button>
           <button type="button" role="tab" aria-selected="false" data-at="feed">آخر النشاط</button>
         </div>
         <div class="aside-body">
           <div id="at-today">
             <div class="today-head">
-              <div><h2>مهام اليوم</h2><small id="todayDate"></small></div>
-              <button class="soft-btn" type="button" id="addBtn"><svg class="ico sm" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>مهمة جديدة</button>
+              <div><h2>المتابعات</h2><small id="todayDate"></small></div>
+              <button class="soft-btn" type="button" id="addBtn"><svg class="ico sm" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>متابعة جديدة</button>
             </div>
-            <form class="addrow" id="addRow"><label class="sr" for="addInput">عنوان المهمة</label><input id="addInput" placeholder="اكتب المهمة واضغط إضافة" autocomplete="off"><button type="submit">إضافة</button></form>
+            <form class="addrow" id="addRow"><label class="sr" for="addInput">عنوان المهمة</label><input id="addInput" placeholder="اكتب المتابعة واضغط إضافة" autocomplete="off"><button type="submit">إضافة</button></form>
             <div class="filt" id="tFilt"></div>
             <div class="tasks" id="tasks"></div>
           </div>
@@ -1065,13 +1218,14 @@ html[dir=ltr] .f-tab::after{left:auto;right:-22px;transform:scaleX(-1)}
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="pf" id="pf" hidden role="dialog" aria-modal="true" aria-label="ملف المشروع"><div class="pf-in" id="pfIn"></div></div>
 
 <script>
 (function(){
 "use strict";
 
 /* ---------- data ---------- */
-var TODAY = new Date(2026, 10, 16);
+var TODAY = (function(){ var d = new Date(); d.setHours(0,0,0,0); return d; })();
 /* ===== i18n: Arabic source, English via dictionary ===== */
 var EN = {
 'آماد · إدارة المشاريع':'Amaad · Project Management','آماد':'Amaad','القائمة':'Menu','القائمة الرئيسية':'Main menu','الإدارة':'Admin','حسابي':'My account',
@@ -1107,7 +1261,8 @@ var EN = {
 'اليوم':'Today','يناير':'January','فبراير':'February','مارس':'March','أبريل':'April','مايو':'May','يونيو':'June','يوليو':'July','أغسطس':'August','سبتمبر':'September','أكتوبر':'October','نوفمبر':'November','ديسمبر':'December',
 'الأحد':'Sunday','الإثنين':'Monday','الثلاثاء':'Tuesday','الأربعاء':'Wednesday','الخميس':'Thursday','الجمعة':'Friday','السبت':'Saturday',
 'د. عبدالله صلاح الشهري':'Dr. Abdullah Salah Alshehri','م. مسفر معيض':'Eng. Musfer Muaidh','عبدالإله الوادعي':'Abdulilah Alwadei','محمد بن فهد':'Mohammed bin Fahad','محمد هاني':'Mohammed Hani','محمد أنس':'Mohammed Anas','عبدالله يحيى الشهري':'Abdullah Yahya Alshehri',
-'شعار':'Logo','اعرض':'Show','افتح':'Open','في السبورة':'on the board','عرض':'Show','تسليم':'deliveries','مشاريع':'projects','الفريق ':'Team'
+'شعار':'Logo','اعرض':'Show','افتح':'Open','في السبورة':'on the board','عرض':'Show','تسليم':'deliveries','مشاريع':'projects','الفريق ':'Team',
+'مسلّمة':'delivered','مخرجات مسلّمة':'outputs delivered','المتابعات المفتوحة':'Open follow-ups','قيمة العقود':'Contract value','مسار العمل':'Workflow','دفعات مستحقة':'Payments due','الضويان':'Al-Dhuwayan','الراجحي الإنسانية':'Al-Rajhi Humanitarian','ملف المشروع':'Project file','في الإغلاق':'Closing','أقرب موعد':'Next date','نتواصل':'Connect','ننفذ':'Execute','نوشن':'Notion','نوشن · آخر تحديث 25 نوفمبر':'Notion · updated 25 Nov','البيانات من نوشن حتى':'data from Notion as of','مليون':'M','المشاريع السبعة في محفظة نوشن. افتح أي مشروع لتشوف ملفه.':'The seven projects in the Notion portfolio. Open any project to see its file.','إذاعة مختلف':'Mukhtalif Radio','م. عبدالإله آل سالم':'Eng. Abdulilah Al Salem','م. مسفر آل سالم':'Eng. Musfer Al Salem','د. عبدالله الشهري':'Dr. Abdullah Alshehri','تم التواصل':'Contacted','عرض مقدم':'Proposal sent','المتابعات المفتوحة على المراحل الخمس: نتواصل، نفهم، نبتكر، ننفّذ، نقيس.':'Open follow-ups across the five phases: connect, understand, create, execute, measure.','من الفرصة إلى العقد':'From lead to contract','التأسيس والتخطيط':'Setup & planning','الأفكار والاعتماد قبل الإنتاج':'Ideas & approval before production','الإنتاج والنشر':'Production & publishing','التقارير والختام':'Reports & closing','أفكار':'ideas','متوقفة':'stopped','مدد العقود':'Contract timelines','بدون موعد':'No date','نهاية العقد':'Contract end','المواعيد القادمة':'Upcoming dates','دفعة':'Payment','مواعيد':'Dates on','موعد':'dates','مضى':'Past','الدفعات ومواعيد التقارير ونهايات العقود والاجتماعات. اضغط على أي يوم لعرض مواعيده.':'Payments, report dates, contract ends and meetings. Click a day to see its dates.','لا توجد مواعيد في هذا اليوم.':'No dates on this day.','إدارة الإنتاج':'Production management','الشراكات والأعمال':'Partnerships & business','الرئيس التنفيذي':'CEO','إدارة البرامج والمشاريع':'Programs & projects','إدارة المحتوى':'Content management','التسويق':'Marketing','مساعد إداري':'Administrative assistant','بانتظار الاعتماد':'Awaiting approval','منشور ومرصود':'Published & tracked','مخطط':'Planned','الدفعات حسب المشروع':'Payments by project','سجل المخرجات':'Outputs register','نورة الملاحي وفتاة العشرين قبل الضريبة':'Norah Al-Mullahi and Fatat Al-Ishreen are before VAT','المشاهدات المرصودة':'Tracked views','عقود':'contracts','قيد الإنتاج':'In production','معتمد':'Approved','الراجحي 16.1 مليون · الضويان 5.45 مليون':'Al-Rajhi 16.1M · Al-Dhuwayan 5.45M','لا يوجد في نوشن ما يثبت استلام أي دفعة':'Nothing in Notion confirms any payment was received','مفوتر':'Invoiced','ريال':'SAR','أرقام المحفظة من نوشن: العقود والدفعات والمخرجات والمشاهدات.':'Portfolio numbers from Notion: contracts, payments, outputs and views.','مخرجًا في':'outputs in','المخرجات المسلّمة حسب المشروع':'Delivered outputs by project','قيمة العقود القائمة':'Active contract value','دفعات مستحقة غير مؤكدة الاستلام':'Payments due, receipt unconfirmed','مستحقة · مفوترة · لم تستحق':'Due · invoiced · not yet due','منشور + معتمد + بانتظار الاعتماد':'Published + approved + awaiting approval','مستحقة':'Due','مفوترة':'Invoiced','لم تستحق':'Not yet due','مستلمة':'Received','فُوترت':'Invoiced','غير مرصود':'not tracked','المستهدف والمحقق لكل مسار وبرنامج، من شجرة المشاريع في نوشن.':'Target vs achieved for each track and program, from the Notion project tree.','جاري':'Running','مكتمل':'Complete','لم يبدأ':'Not started','يحتاج تأكيد':'To confirm','مسار':'Track','برنامج':'Program','مبادرة':'Initiative','المشروع ← مسار ← برنامج ← مبادرة ← مخرج':'Project → track → program → initiative → output','نظرة':'Overview','الشجرة':'Tree','الدفعات':'Payments','المخرجات':'Outputs','المحاضر':'Minutes','وين وصلنا':'Where we are','آخر تحديث في نوشن':'Last updated in Notion','القيمة':'Value','المدة':'Duration','انتهت المدة':'Term ended','باقي':'left:','المخرجات المسلّمة':'Delivered outputs','الاستلام غير مؤكد':'receipt unconfirmed','مدير المشروع':'Project manager','جهة العميل':'Client contact','صفحة المشروع في نوشن':'Project page in Notion','مجلد الدرايف':'Drive folder','لم تُرصد':'Not tracked','مخرج مسلَّم من سجل المخرجات':'outputs delivered, from the outputs register','المشاهدات المرصودة في السجل':'Views tracked in the register','لا يوجد في نوشن ما يثبت استلام أي دفعة — الاستلام بانتظار تأكيد الفريق.':'Nothing in Notion confirms any payment — receipt awaits team confirmation.','من قسم «⚠️ يحتاج تأكيد من الفريق» في صفحة المشروع بنوشن.':'From the “⚠️ Needs team confirmation” section of the project page in Notion.','التالي':'Next','لا توجد محاضر مسجلة.':'No minutes recorded.','إغلاق':'Close','انطلاق':'Kick-off','اعتماد':'Approval','ختامي':'Closing','داخلي':'Internal','مؤسسة نورة الملاحي':'Norah Al-Mullahi Foundation','شركة إثراء المتون غير الربحية':'Ithraa Al-Mutoon (non-profit company)','مؤسسة الضويان · العقد مع جمعية أكفاء الشبابية':'Al-Dhuwayan Foundation · contract with Akfaa Youth Association','مؤسسة الراجحي الإنسانية':'Al-Rajhi Humanitarian Foundation','نشر':'Publishing','تسليم':'Delivery','المتابعات':'Follow-ups','متابعة جديدة':'New follow-up','اكتب المتابعة واضغط إضافة':'Type a follow-up and press Add','لا توجد متابعات هنا.':'No follow-ups here.','أُضيفت المتابعة إلى':'Follow-up added to','آخر تحديث لصفحات المشاريع في نوشن':'Project pages last updated in Notion','أمس':'yesterday','قبل يومين':'2 days ago','يومًا':'days','أيام':'days','يوم واحد':'1 day','يومان':'2 days','يوم':'day','لا مواعيد هذا الأسبوع.':'No dates this week.','نتواصل ← نقيس':'Connect → Measure','مشاريع':'projects','الفريق':'Team','مكنون':'Maknoon','مدة العقد المنقضية':'Contract time elapsed','افتح ملف':'Open file:','المشاريع':'Projects'
 };
 var EN_EXACT = {'ح':'S','ن':'M','ث':'T','ر':'W','خ':'T','ج':'F','س':'S','ع':'A','عش':'AS','مم':'MM','عو':'AW','مف':'MF','مه':'MH','مأ':'MA','عي':'AY','ص':'AM','م':'PM'};
 var EN_RX = [
@@ -1115,7 +1270,9 @@ var EN_RX = [
   [/(\d+) من (\d+) منجزة/g,'$1 of $2 done'],[/الهدف (\d+) من (\d+)/g,'Target $1 of $2'],
   [/متأخر (\d+) أيام/g,'$1 days late'],[/متأخر يوم/g,'1 day late'],[/باقي (\d+) من (\d+) بدون شعار\./g,'$1 of $2 have no logo.'],
   [/(\d[\d:.]*) ([صم])(?![؀-ۿ])/g,function(m,a,b){return a+' '+(b==='ص'?'AM':'PM');}],
-  [/3\.1 يوم/g,'3.1 days']
+  [/3\.1 يوم/g,'3.1 days'],
+  [/([\d.,]+) من ([\d.,]+)/g,'$1 of $2'],[/غير مرصود من ([\d.,]+)/g,'not tracked of $1'],[/قبل (\d+) (أيام|يومًا)/g,'$1 days ago'],[/متأخر (\d+) يومًا/g,'$1 days late'],[/باقي (\d+) (أيام|يومًا)/g,'$1 days left'],
+  [/(\d+) مخرجًا في 7 مشاريع/g,'$1 outputs in 7 projects'],[/(\d+) دفعة/g,'$1 payments'],[/(\d+) أفكار · (\d+) متوقفة/g,'$1 ideas · $2 stopped']
 ];
 var LANG = (function(){ try{ return localStorage.getItem('amaad-lang')||'ar'; }catch(e){ return 'ar'; } })();
 function trStr(s){
@@ -1162,79 +1319,320 @@ function initI18n(){
 var MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
 var WD = ['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 var WD_S = ['ح','ن','ث','ر','خ','ج','س'];
-var PHASES = ['نفهم','نبتكر','ننفّذ','نقيس'];
+var PHASES = ['نتواصل','نفهم','نبتكر','ننفّذ','نقيس'];
+var PHASE_DEF = ['من الفرصة إلى العقد','التأسيس والتخطيط','الأفكار والاعتماد قبل الإنتاج','الإنتاج والنشر','التقارير والختام'];
 var STATUS = {
   ok:{t:'على المسار',c:'p-ok',dot:'#2F8A63'}, warn:{t:'يحتاج متابعة',c:'p-warn',dot:'#E59758'},
-  late:{t:'متأخر',c:'p-late',dot:'#B3261E'}, done:{t:'مكتمل',c:'p-done',dot:'#1A1833'}
+  late:{t:'متأخر',c:'p-late',dot:'#B3261E'}, closing:{t:'في الإغلاق',c:'p-done',dot:'#5F294A'}, done:{t:'مكتمل',c:'p-done',dot:'#1A1833'}
 };
-function D(m,d){ return new Date(2026, m, d); }
+var SYNC = new Date(2026,10,25); /* آخر تحديث لصفحات المشاريع في نوشن */
+function D(y,m,d){ return new Date(y, m-1, d); }
+function nf(n){ return Math.round(n).toLocaleString('en-US'); }
+function tx(o,k){ return (LANG==='en' && o.e && o.e[k]!=null) ? o.e[k] : o[k]; }
+function tn(o){ return (LANG==='en' && o.e) ? o.e : o.n; }
+function N(l,n,e,t,a,s,note,ne){ return {l:l,n:n,e:e,t:t,a:a,s:s,note:note||'',ne:ne||''}; }
+function P(n,amt,d,st,e){ return {n:n,amt:amt,d:d,st:st||'',e:e}; }
+
+/* ===== المشاريع السبعة — من «محفظة المشاريع» في نوشن ===== */
 var CLIENTS = [
-  {id:'maknon', name:'مكنون', desc:'الجمعية الخيرية لتحفيظ القرآن الكريم بالرياض', contract:'عقد سنوي', services:['حملات تسويقية','برامج','إدارة السوشل ميديا'], phase:3, pct:62, status:'ok', next:'اعتماد خطة محتوى ديسمبر', kind:'خطة', due:D(10,24), start:D(10,3), tint:'#1F6B5E'},
-  {id:'ithraa', name:'إثراء المتون', desc:'شركة غير ربحية لتطوير التعليم الشرعي', contract:'يُحدد', services:['إدارة التسويق','العلاقات العامة'], phase:2, pct:35, status:'warn', next:'مسودة خطة العلاقات العامة', kind:'خطة', due:D(10,19), start:D(10,9), tint:'#7A5530'},
-  {id:'sabeai', name:'السبيعي الخيرية', desc:'مؤسسة السبيعي الخيرية', contract:'يُحدد', services:['تفعيل وتبني الكفاءات'], phase:1, pct:15, status:'ok', next:'ورشة الفهم مع فريق المؤسسة', kind:'ورشة', due:D(10,22), start:D(10,12), tint:'#24476B'},
-  {id:'fatat20', name:'فتاة العشرين', desc:'جمعية فتاة العشرين', contract:'يُحدد', services:['تصميم مقاطع','مونتاج','إخراج'], phase:3, pct:70, status:'late', next:'مونتاج المقطع الثالث', kind:'إنتاج', due:D(10,17), start:D(10,5), tint:'#8A3D63'},
-  {id:'naqla', name:'نقلة', desc:'منصة الفرص المهنية في القطاع غير الربحي', contract:'يُحدد', services:['إدارة الحسابات','المحتوى'], phase:4, pct:85, status:'ok', next:'التقرير الشهري لنوفمبر', kind:'تقرير', due:D(10,30), start:D(10,1), tint:'#2E5E8A'},
-  {id:'jathwa', name:'جذوة', desc:'جذوة', contract:'يُحدد', services:['إدارة الحسابات','المحتوى'], phase:2, pct:40, status:'warn', next:'تأكيد نطاق العمل مع العميل', kind:'اجتماع', due:D(10,18), start:D(10,11), tint:'#8A4B12'},
-  {id:'norah', name:'نورة الملاحي', desc:'مؤسسة نورة الملاحي الأهلية', contract:'يُحدد', services:['بودكاست رقمي'], phase:3, pct:50, status:'ok', next:'تسجيل الحلقة الثانية', kind:'إنتاج', due:D(10,26), start:D(10,10), tint:'#3F3A6B'}
+  {id:'maknon', code:'MKN-26', name:'مكنون', full:'خدمات إعلامية لمبادرات المحتوى القرآني', desc:'الجمعية الخيرية لتحفيظ القرآن الكريم بالرياض',
+   services:['اتصال مؤسسي','حملات إعلامية','محتوى قرآني'], phase:4, status:'warn', start:D(2026,7,12), end:D(2027,7,10),
+   value:402504, vat:'شامل الضريبة · 33,542 شهريًا', lead:'د. عبدالله صلاح الشهري', client:'أ. عبدالله القرني (منسق الجمعية)',
+   next:'تقرير الحصر وقياس الأثر – نوفمبر', kind:'تقرير', due:D(2026,11,30),
+   where:'الشهر الخامس من العقد. حملة «يا حظنا» اكتملت (648 ألف ظهور، 8,157 دخول للموقع)، ومبادرة صناعة المحتوى القرآني نُفذت، ومحتوى حملتي «السلف والقرآن» و«في كتاب مكنون» جاهز، وتصور ثلاث مبادرات جديدة بانتظار الاعتماد.',
+   ph:[['ok','العقد موقع 12 يوليو'],['warn','لا خطة شهرية معتمدة ولا تقويم محتوى'],['wait','التصور القادم ومحتوى حملتين بانتظار الاعتماد'],['wait','جارية · يا حظنا اكتملت'],['warn','تقريران صادران · تقارير الحصر الشهرية ناقصة']],
+   out:{pub:2,ok:1,wait:6,prod:0,plan:8}, views:648110,
+   confirm:['استلام دفعات يوليو – أكتوبر (4 × 33,542)','تقارير الحصر الشهرية والفواتير — العقد يربط كل دفعة بتقرير معتمد','الخطط الشهرية وتقويم المحتوى المعتمد','ردّ الجمعية على التصور القادم ومحتوى الحملتين','رقم التسجيلات الفعلية من حملة يا حظنا لإقفال أثرها'],
+   notion:'https://app.notion.com/p/41ccc3c17904804e8e24e49314691232', drive:'https://drive.google.com/drive/folders/1rLxC1b0zM5hBRoZg5L27wDQuoQYWfgC7',
+   e:{full:'Media services for Quranic content initiatives', next:'Monthly impact report – November', vat:'VAT incl. · 33,542 monthly', client:'Abdullah Al-Qarni (association coordinator)',
+      where:'Month five of the contract. The “Ya Hathana” campaign is complete (648K impressions, 8,157 site visits), the Quranic content-making initiative is done, content for two campaigns is ready, and a plan for three new initiatives awaits approval.',
+      ph:['Contract signed 12 July','No approved monthly plan or content calendar','Next plan and two campaigns await approval','Running · Ya Hathana complete','Two reports issued · monthly impact reports missing'],
+      confirm:['Receipt of July–October payments (4 × 33,542)','Monthly impact reports and invoices — each payment needs an approved report','Approved monthly plans and content calendar','The association’s reply on the next plan and two campaigns','Actual registrations from Ya Hathana to close its impact']},
+   tree:[
+     N(1,'مسار المحتوى القرآني','Quranic content track',12,4,'run','شهور العقد','contract months'),
+     N(2,'الحملات الإعلامية القرآنية','Quranic media campaigns',3,1,'run','حملات','campaigns'),
+     N(3,'حملة «يا حظنا»','“Ya Hathana” campaign',null,null,'done','648,110 ظهور · 8,157 دخول للموقع','648,110 impressions · 8,157 visits'),
+     N(3,'حملة «السلف والقرآن»','“The Salaf and the Quran” campaign',null,null,'wait','المحتوى بانتظار الاعتماد','content awaits approval'),
+     N(3,'حملة «في كتاب مكنون»','“Fi Kitab Maknoon” campaign',null,null,'wait','المحتوى جاهز 15 نوفمبر','content ready 15 Nov'),
+     N(2,'بناء قدرات صناعة المحتوى القرآني','Quranic content capacity building',null,null,'done','',''),
+     N(3,'مبادرة صناعة المحتوى القرآني','Quranic content-making initiative',null,null,'done','17 فكرة · التقرير 13 أكتوبر','17 ideas · report 13 Oct'),
+     N(2,'مبادرات «القرآن… أثر يمتد في الحياة»','“The Quran… a lasting impact” initiatives',200000,0,'todo','التصور رُفع 9 نوفمبر','plan submitted 9 Nov'),
+     N(3,'أين وصل فاصل مصحفك؟','Where is your Mushaf bookmark?',null,null,'todo','',''),
+     N(3,'لقاءات عفوية مع الأطفال','Spontaneous talks with children',null,null,'todo','',''),
+     N(3,'سلاسل قرآنية','Quranic series',12,0,'todo','منشور','posts')
+   ],
+   pay:[P('دفعة يوليو',33542,D(2026,7,31),'','July'),P('دفعة أغسطس',33542,D(2026,8,31),'','August'),P('دفعة سبتمبر',33542,D(2026,9,30),'','September'),P('دفعة أكتوبر',33542,D(2026,10,31),'','October'),P('دفعة نوفمبر',33542,D(2026,11,30),'','November'),P('دفعة ديسمبر',33542,D(2026,12,31),'','December'),P('دفعة يناير',33542,D(2027,1,31),'','January'),P('دفعة فبراير',33542,D(2027,2,28),'','February'),P('دفعة مارس',33542,D(2027,3,31),'','March'),P('دفعة أبريل',33542,D(2027,4,30),'','April'),P('دفعة مايو',33542,D(2027,5,31),'','May'),P('دفعة يونيو',33542,D(2027,6,30),'','June')]
+  },
+  {id:'norah', code:'NML-26', name:'نورة الملاحي', full:'بودكاست ودقائق رقمية', desc:'مؤسسة نورة الملاحي',
+   services:['بودكاست','دقائق رقمية','إنتاج مرئي'], phase:4, status:'ok', start:D(2026,7,16), end:D(2027,7,15),
+   value:140000, vat:'عقدان · قبل الضريبة (161,000 شاملة)', lead:'م. عبدالإله آل سالم', client:'عبدالله القباع (مشرف المؤسسة)',
+   next:'آخر الدقائق الرقمية + الدفعة الرابعة (12,000)', kind:'نشر', due:D(2026,12,18),
+   where:'دقائق رقمية في النشر — 6 من 12 مصوّرة، وأول دقيقة نُشرت 15 نوفمبر (7,023 مشاهدة)، والدفعة الثانية مفوترة. البودكاست: الحلقات الست مصوّرة وبانتظار المونتاج. المنفذ: إذاعة مختلف.',
+   ph:[['ok','عقدان موقعان 16 يوليو'],['ok','الخطة التنفيذية موقعة 18 أغسطس'],['ok','12 نصًا معتمدًا · محاور البودكاست تحتاج توثيق'],['wait','جارية · دقيقة كل 3 أيام'],['wait','صدر أول تقرير مرحلي']],
+   out:{pub:1,ok:2,wait:1,prod:12,plan:24}, views:7023,
+   confirm:['استلام الدفعة الأولى للبرنامجين','التقرير المرحلي الأول للبودكاست ودفعته الثانية (24,000)','عناوين حلقات البودكاست الست وضيوفها','اسم الضيف الرابع لمحور التطبيقات','رفع النصوص المعتمدة والهوية البصرية لمجلد المشروع'],
+   notion:'https://app.notion.com/p/41fcc3c17904818bb1bddb1006e4902a', drive:'https://drive.google.com/drive/folders/1lADHjQ9rdy_3MxRjGAfX7gXWUAdOhS7-',
+   e:{full:'Podcast and Digital Minutes', next:'Last digital minutes + 4th payment (12,000)', vat:'Two contracts · before VAT (161,000 incl.)', client:'Abdullah Al-Qabbaa (foundation supervisor)',
+      where:'Digital Minutes is publishing — 6 of 12 filmed, the first minute went live on 15 Nov (7,023 views) and the second payment is invoiced. Podcast: all six episodes are filmed and await editing. Producer: Mukhtalif Radio.',
+      ph:['Two contracts signed 16 July','Execution plan signed 18 August','12 scripts approved · podcast topics need sign-off','Running · one minute every 3 days','First progress report issued'],
+      confirm:['Receipt of the first payment for both programs','Podcast progress report 1 and its second payment (24,000)','Titles and guests of the six podcast episodes','Name of the fourth guest for the apps topic','Upload approved scripts and visual identity to the project folder']},
+   tree:[
+     N(1,'مسار التوعية والتثقيف','Awareness & education track',2000000,7023,'run','مشاهدة واستماع · مليون لكل برنامج','views & listens · 1M per program'),
+     N(2,'دقائق رقمية','Digital Minutes',1000000,7023,'run','مشاهدة · عقد 60,000','views · contract 60,000'),
+     N(3,'دقائق رقمية – الموسم الأول','Digital Minutes – season 1',12,1,'run','منشور · كل 3 أيام من 15 نوفمبر','published · every 3 days from 15 Nov'),
+     N(2,'بودكاست مؤسسة نورة الملاحي','Norah Al-Mullahi Foundation podcast',1000000,0,'run','مشاهدة واستماع · عقد 80,000','views & listens · contract 80,000'),
+     N(3,'البودكاست – الموسم الأول','Podcast – season 1',6,0,'run','التصوير اكتمل · المونتاج لم يبدأ','filming done · editing not started')
+   ],
+   pay:[P('البودكاست – الدفعة 1',20000,D(2026,7,16),'','Podcast – payment 1'),P('البودكاست – الدفعة 2',24000,D(2026,9,1),'','Podcast – payment 2'),P('البودكاست – الدفعة 3',12000,D(2026,11,1),'','Podcast – payment 3'),P('البودكاست – الدفعة 4',16000,D(2026,12,1),'','Podcast – payment 4'),P('البودكاست – الدفعة 5',8000,D(2027,1,1),'','Podcast – payment 5'),
+        P('دقائق رقمية – الدفعة 1',15000,D(2026,8,18),'','Minutes – payment 1'),P('دقائق رقمية – الدفعة 2',18000,D(2026,11,16),'inv','Minutes – payment 2'),P('دقائق رقمية – الدفعة 3',9000,D(2026,11,1),'','Minutes – payment 3'),P('دقائق رقمية – الدفعة 4',12000,D(2026,12,18),'','Minutes – payment 4'),P('دقائق رقمية – الدفعة 5',6000,D(2027,1,1),'','Minutes – payment 5')]
+  },
+  {id:'sabeai', code:'SBY-26', name:'السبيعي الخيرية', full:'تفعيل وتبني الكفاءات', desc:'مؤسسة السبيعي الخيرية',
+   services:['تفعيل الكفاءات','تبني الكفاءات','بودكاست'], phase:4, status:'warn', start:D(2026,8,15), end:D(2027,7,21),
+   value:831000, vat:'7 دفعات · مرجع DR-2026/0299', lead:'م. مسفر آل سالم', client:'أ. عبدالله المانع',
+   next:'دفعة ديسمبر (90,000) وتحديث نسب الإنجاز', kind:'دفعة', due:D(2026,12,1),
+   where:'الخطة التنفيذية موقعة (9 نوفمبر). الدراسة ونموذج إطار المحتوى مسلّمين وبانتظار الاعتماد. التفعيل بدأ مع 3 كفاءات، والمنفذ 24 مقطعًا من 30. البودكاست والتبني والمنشورات ما بدأت، والمشاهدات ما رُصدت.',
+   ph:[['ok','الخطة التنفيذية والمالية موقعة · العقد المنفصل غير موجود'],['ok','الانطلاق 19 يوليو · الفريق واللجنة الاستشارية'],['wait','الدراسة والإطار بانتظار الاعتماد'],['wait','24 من 30 مقطعًا'],['warn','المشاهدات صفر في ملف الرصد']],
+   out:{pub:0,ok:3,wait:3,prod:0,plan:7}, views:0,
+   confirm:['العقد الموقع مع المؤسسة (الموجود الخطة التنفيذية فقط)','جدول الدفعات المعتمد: 7 دفعات في الخطة مقابل 6 في ملف المتابعة','استلام الدفعات المستحقة أغسطس – نوفمبر (570,000)','روابط ومشاهدات المقاطع الـ24','اعتماد الدراسة ونموذج إطار المحتوى','مذكرات التفاهم الموقعة مع الكفاءات'],
+   notion:'https://app.notion.com/p/420cc3c17904818fb892ceaa4d54ae43', drive:'https://drive.google.com/drive/folders/19R_Qjn9Ht2ZkCUazSNAQtcW8kEDHYcTc',
+   e:{full:'Talent activation & adoption', next:'December payment (90,000) and progress update', vat:'7 payments · ref. DR-2026/0299', client:'Abdullah Al-Manea',
+      where:'Execution plan signed (9 Nov). The study and content framework are delivered and await approval. Activation started with 3 talents; 24 of 30 short videos are done. Podcast, adoption and posts haven’t started, and views aren’t tracked yet.',
+      ph:['Execution & financial plan signed · separate contract not found','Kick-off 19 July · team and advisory committee','Study and framework await approval','24 of 30 videos','Views are zero in the tracking file'],
+      confirm:['Signed contract with the foundation (only the plan was found)','Approved payment schedule: 7 in the plan vs 6 in the tracker','Receipt of payments due Aug–Nov (570,000)','Links and views for the 24 videos','Approval of the study and content framework','Signed MoUs with the talents']},
+   tree:[
+     N(1,'مسار تفعيل وتبني الكفاءات','Talent activation & adoption track',10000000,0,'run','مشاهدة · لم تُرصد','views · not tracked'),
+     N(2,'الدراسة وإطار المحتوى','Study & content framework',4,2,'wait','',''),
+     N(3,'دراسة واقع التأثير','Influence landscape study',null,null,'wait','سُلّمت 1 أكتوبر · بانتظار الاعتماد','delivered 1 Oct · awaiting approval'),
+     N(3,'نموذج إطار المحتوى','Content framework model',null,null,'wait','سُلّم 19 أكتوبر · بانتظار الاعتماد','delivered 19 Oct · awaiting approval'),
+     N(2,'تفعيل الكفاءات','Talent activation',5,3,'run','كفاءات','talents'),
+     N(3,'المقاطع القصيرة','Short videos',30,24,'run','جبر المدارية 4 · العلاوي 10 · أسامة حكمي 10','Jabr 4 · Al-Allawi 10 · Osama Hakami 10'),
+     N(3,'المنشورات','Posts',60,0,'todo','',''),
+     N(2,'تبني الكفاءات','Talent adoption',3,0,'todo','كفاءات','talents'),
+     N(3,'بودكاست عبدالعزيز المقبل','Abdulaziz Al-Muqbil podcast',10,0,'todo','حلقات','episodes'),
+     N(3,'الجلسات الاستشارية والرؤى','Advisory sessions & insights',10,0,'todo','جلسات','sessions'),
+     N(3,'توثيق الحسابات','Account verification',5,0,'todo','حسابات','accounts')
+   ],
+   pay:[P('الدفعة 1',150000,D(2026,8,1),'','Payment 1'),P('الدفعة 2',150000,D(2026,9,1),'','Payment 2'),P('الدفعة 3',135000,D(2026,10,1),'','Payment 3'),P('الدفعة 4',135000,D(2026,11,1),'','Payment 4'),P('الدفعة 5',90000,D(2026,12,1),'','Payment 5'),P('الدفعة 6',80000,D(2027,3,1),'','Payment 6'),P('الدفعة 7',91000,D(2027,7,1),'','Payment 7')]
+  },
+  {id:'ithraa', code:'ETH-26', name:'إثراء المتون', full:'خطة التسويق والعلاقات العامة', desc:'شركة إثراء المتون غير الربحية',
+   services:['التسويق','العلاقات العامة','تنمية الموارد'], phase:4, status:'late', start:D(2026,6,14), end:D(2027,2,28),
+   value:286350, vat:'حتى 286,350 حسب نسبة الإنجاز · 4 × 25%', lead:'م. مسفر آل سالم', client:'أ. عبدالله العمر · عبدالله الحسيني',
+   next:'التقرير الربعي الثاني', kind:'تقرير', due:D(2026,12,14),
+   where:'الشهر السادس من 8 أشهر. الخطة التنفيذية سُلّمت 15 أغسطس، وملفات الوقف ومشاريع المانحين جاهزة. الحملتان ما لقينا ما يثبت نشرهما، وتقرير الربع الأول غير موجود، والإيرادات غير مرصودة — خطر لأن قيمة العقد مربوطة بنسبة الإنجاز.',
+   ph:[['ok','الاتفاقية موقعة 14 يونيو'],['ok','الخطة التنفيذية وجدول جانت · الاعتماد غير موثق'],['wait','ملفات الوقف والمشاريع بانتظار الاعتماد'],['warn','الحملتان والحسابات غير موثقة'],['warn','تقرير الربع الأول والشهرية غير موجودة']],
+   out:{pub:0,ok:0,wait:6,prod:0,plan:5}, views:0,
+   confirm:['استلام الدفعتين الأولى والثانية (71,587.5 لكل دفعة)','تقرير الربع الأول والتقارير الشهرية','تنفيذ حملة بداية الدراسة وحملة معرض الكتاب — الروابط والأرقام','الأرقام الحالية للمهام العشرين: الإيرادات والزيارات والمسجلون والمثرون','اعتماد إثراء للخطة التنفيذية والملف التسويقي للوقف','اسم ضابط الاتصال المرشح من آماد'],
+   notion:'https://app.notion.com/p/420cc3c1790481109371fe633b7d9caa', drive:'https://drive.google.com/drive/folders/1CDOAu1ENzFvYImIShY5w5qpZndke0Jx5',
+   e:{full:'Marketing & public relations plan', next:'Second quarterly report', vat:'Up to 286,350 by achievement · 4 × 25%', client:'Abdullah Al-Omar · Abdullah Al-Husaini',
+      where:'Month six of eight. The execution plan was delivered on 15 Aug and the endowment and donor-project files are ready. We found no proof the two campaigns ran, the Q1 report is missing and revenue isn’t tracked — a risk, since the contract value depends on achievement.',
+      ph:['Agreement signed 14 June','Execution plan and Gantt · approval not documented','Endowment and project files await approval','Campaigns and accounts not documented','Q1 and monthly reports missing'],
+      confirm:['Receipt of payments 1 and 2 (71,587.5 each)','Q1 report and monthly reports','Back-to-school and book-fair campaigns — links and numbers','Current figures for the 20 tasks: revenue, visits, sign-ups, contributors','Ithraa’s approval of the plan and the endowment marketing file','Name of Amaad’s nominated liaison officer']},
+   tree:[
+     N(1,'المسار الإعلامي','Media track',null,null,'run','',''),
+     N(2,'الحملات الإعلامية','Media campaigns',2,0,'warn','لا يوجد ما يثبت التنفيذ','no proof of execution'),
+     N(3,'حملة بداية الدراسة','Back-to-school campaign',null,null,'warn','5 فيديوهات + 10 تصاميم + 15 تغريدة · من 23 أغسطس','5 videos + 10 designs + 15 tweets · from 23 Aug'),
+     N(3,'حملة معرض الرياض للكتاب','Riyadh Book Fair campaign',null,null,'warn','5 فيديوهات + 10 تصاميم + 15 تغريدة','5 videos + 10 designs + 15 tweets'),
+     N(2,'الحضور الرقمي والمنصات','Digital presence & platforms',6000000,null,'todo','زيارة · غير مرصود','visits · not tracked'),
+     N(2,'المشايخ والمثرون والظهور الإعلامي','Scholars, contributors & media',500,null,'todo','مثرٍ معتمد · غير مرصود','approved contributors · not tracked'),
+     N(1,'مسار العلاقات العامة','Public relations track',null,null,'run','',''),
+     N(2,'الاستدامة المالية','Financial sustainability',4900000,null,'wait','ريال · الإيرادات غير مرصودة','SAR · revenue not tracked'),
+     N(3,'إنشاء وقف للشركة','Company endowment',200000,null,'wait','دليل المسوق جاهز','marketer guide ready'),
+     N(3,'إيرادات المشاريع لدى المانحين','Donor project revenue',3000000,null,'wait','ملفات المشاريع جاهزة 6 أكتوبر','project files ready 6 Oct'),
+     N(3,'بيع الكتب للجهات الخيرية','Book sales to charities',1500000,null,'warn','ما لقينا شيئًا','nothing found'),
+     N(3,'إيرادات العضويات','Membership revenue',200000,null,'todo','',''),
+     N(2,'الشراكات الأكاديمية والدولية','Academic & international partnerships',13,null,'todo','شراكة ومقرر','partnerships & courses')
+   ],
+   pay:[P('الدفعة 1 (25%)',71587.5,D(2026,6,14),'','Payment 1 (25%)'),P('الدفعة 2 (25%)',71587.5,D(2026,9,14),'','Payment 2 (25%)'),P('الدفعة 3 (25%)',71587.5,D(2026,12,14),'','Payment 3 (25%)'),P('الدفعة 4 (25%)',71587.5,D(2027,2,28),'','Payment 4 (25%)')]
+  },
+  {id:'fatat20', code:'FTA-26', name:'فتاة العشرين', full:'مشروعا «وسم» و«صحبة»', desc:'جمعية فتاة العشرين',
+   services:['مقاطع مؤثرين','كولاج','ترويج'], phase:2, status:'late', start:D(2026,10,1), end:D(2027,1,31),
+   value:35000, vat:'غير شامل الضريبة · دفعتان 50/50', lead:'يُحدد', client:'صفية المحمود (المدير التنفيذي)',
+   next:'التقرير النهائي + 11 مقطعًا', kind:'تسليم', due:D(2027,1,31),
+   where:'الشهر الثالث من 4 أشهر. العقد موقع، لكن ما لقينا في الدرايف أي أثر للتنفيذ: لا مؤثرين محددين، لا نصوص، لا مقاطع. والمطلوب 11 مقطعًا قبل 31 يناير.',
+   ph:[['ok','العقد موقع 9 سبتمبر'],['warn','لا خطة ولا اختيار مؤثرين'],['warn','لا نصوص أو أفكار معتمدة'],['warn','لا شيء في الدرايف'],['none','قادم — 31 يناير']],
+   out:{pub:0,ok:0,wait:0,prod:0,plan:5}, views:0,
+   confirm:['استلام الدفعة الأولى (17,500)','وين وصل التنفيذ؟ ومين المؤثرين المختارين لـ«وسم» و«صحبة»؟','اسم المشروع المعتمد حسب العقد: «وسم» (لا «سمو»)','هل شحنت الجمعية رصيد الترويج (2,000)؟','مدير المشروع من آماد'],
+   notion:'https://app.notion.com/p/420cc3c1790481508e18f8d78705cb02', drive:'https://drive.google.com/drive/folders/1P9fWgAAMb-S5dnJmvpfOhH2JijSFwVpv',
+   e:{full:'“Wasm” and “Suhba” projects', next:'Final report + 11 videos', vat:'Before VAT · two payments 50/50', client:'Safiya Al-Mahmoud (executive director)',
+      where:'Month three of four. The contract is signed, but the Drive shows no sign of execution yet: no chosen influencers, no scripts, no videos — and 11 videos are due by 31 January.',
+      ph:['Contract signed 9 September','No plan or influencer selection','No approved scripts or ideas','Nothing in the Drive','Upcoming — 31 January'],
+      confirm:['Receipt of the first payment (17,500)','Where is execution? Who are the influencers for Wasm and Suhba?','Project name per the contract: “Wasm” (not “Sumu”)','Did the association top up the promotion budget (2,000)?','Amaad’s project manager']},
+   tree:[
+     N(1,'مسار مشروعا «وسم» و«صحبة»','“Wasm” & “Suhba” track',11,0,'warn','مقطعًا','videos'),
+     N(2,'المقطع التعريفي والترويج','Intro video & promotion',1,0,'todo','ميزانية الترويج 2,000 على الجمعية','promotion budget 2,000 by the association'),
+     N(2,'«وسم» — تطوير الذات وبناء العادات','“Wasm” — self-development & habits',5,0,'todo','مقاطع 5–7 دقائق','5–7 min videos'),
+     N(2,'«صحبة» — سير الصحابيات','“Suhba” — lives of the Sahabiyat',5,0,'todo','مقاطع كولاج','collage videos')
+   ],
+   pay:[P('الدفعة 1 (50%)',17500,D(2026,9,9),'','Payment 1 (50%)'),P('الدفعة 2 (50%)',17500,D(2027,1,31),'','Payment 2 (50%)')]
+  },
+  {id:'dwn', code:'DWN-26', name:'الضويان', full:'تفعيل المؤثرين في الجوانب القيمية', desc:'مؤسسة الضويان · العقد مع جمعية أكفاء الشبابية',
+   services:['تفعيل المؤثرين','حلقات يوتيوب','مقاطع قصيرة'], phase:5, status:'late', start:D(2026,4,1), end:D(2026,11,30),
+   value:200000, vat:'شامل الضريبة · 3 دفعات 40/20/40', lead:'د. عبدالله صلاح الشهري', client:'مجاهد الشهراني (جمعية أكفاء)',
+   next:'إكمال 3 حلقات لخلف القحطاني واعتماد الختامي', kind:'إغلاق', due:D(2026,11,30),
+   where:'المشروع في الختام. التقرير الختامي سُلّم 8 أكتوبر وتعديلاته 20 أكتوبر: 40 مقطعًا لـ8 مؤثرين حققت 5,454,301 مشاهدة. باقي 3 حلقات لخلف القحطاني، واعتماد الختامي، واستلام الدفعات.',
+   ph:[['ok','الاتفاقية موقعة 31 مارس'],['ok','اختيار المؤثرين والمواضيع'],['ok','المسارات المتفق عليها'],['wait','40 من 43 منشورة'],['wait','الختامي بانتظار الاعتماد']],
+   out:{pub:10,ok:0,wait:1,prod:1,plan:0}, views:5454301,
+   confirm:['استلام الدفعات الثلاث (200,000)','اعتماد الجمعية للختامي بعد تعديلات 20 أكتوبر','الحلقات الثلاث الباقية لخلف القحطاني: تُستكمل أو تُغلق بالاتفاق','اسم الجهة المعتمد: «مؤسسة الضويان» أو «جمعية أكفاء الشبابية»','محاضر الاجتماعات مع الجمعية'],
+   notion:'https://app.notion.com/p/420cc3c17904812880bae74a15fa95e3', drive:'https://drive.google.com/drive/folders/1KrwuUXtOOujpwUr5l_tSd097tr8sWVb3',
+   e:{full:'Influencer activation for values', next:'Finish 3 Khalaf Al-Qahtani episodes and get the final report approved', vat:'VAT incl. · 3 payments 40/20/40', client:'Mujahid Al-Shahrani (Akfaa association)',
+      where:'The project is closing. The final report was delivered on 8 Oct with edits on 20 Oct: 40 videos by 8 influencers reached 5,454,301 views. Three Khalaf Al-Qahtani episodes, final-report approval and the payments remain.',
+      ph:['Agreement signed 31 March','Influencers and topics chosen','Agreed tracks','40 of 43 published','Final report awaits approval'],
+      confirm:['Receipt of all three payments (200,000)','Association’s approval of the final report after the 20 Oct edits','The three remaining Khalaf Al-Qahtani episodes: finish or close by agreement','Which name to use: Al-Dhuwayan Foundation or Akfaa Youth Association','Meeting minutes with the association']},
+   tree:[
+     N(1,'مسار الجوانب القيمية','Values track',null,5454301,'run','مشاهدة','views'),
+     N(2,'تفعيل المؤثرين','Influencer activation',43,40,'run','مقطعًا منشورًا · 8 مؤثرين','videos published · 8 influencers'),
+     N(3,'المقاطع القصيرة','Short videos',23,23,'done','قرابة 4.95 مليون مشاهدة','about 4.95M views'),
+     N(3,'الحلقات المطولة على يوتيوب','Long YouTube episodes',20,17,'run','قرابة 504 ألف · باقي 3 لخلف القحطاني','about 504K · 3 left for Khalaf Al-Qahtani')
+   ],
+   pay:[P('الدفعة 1 (40%)',80000,D(2026,3,31),'','Payment 1 (40%)'),P('الدفعة 2 (20%)',40000,D(2026,7,12),'','Payment 2 (20%)'),P('الدفعة 3 (40%)',80000,D(2026,10,8),'','Payment 3 (40%)')]
+  },
+  {id:'rajhi', code:'RJH-26', name:'الراجحي الإنسانية', full:'تفعيل المؤثرين في قضايا الشباب', desc:'مؤسسة الراجحي الإنسانية',
+   services:['تفعيل المؤثرين','بودكاست','البناء السليم للأسرة'], phase:5, status:'closing', start:D(2026,4,1), end:D(2026,12,1),
+   value:420000, vat:'شامل الضريبة · 4 دفعات 20/30/30/20', lead:'م. عبدالإله آل سالم', client:'أ. تركي البقمي (مدير المشاريع)',
+   next:'اعتماد الختامي والدفعة الأخيرة (84,000)', kind:'إغلاق', due:D(2026,12,1),
+   where:'التنفيذ اكتمل 1 أكتوبر، والتقرير الختامي سُلّم 16 نوفمبر: 16,119,320 مشاهدة مقابل 8,250,000 مستهدفة (195.4%)، من 9 مشاركات على 5 منصات في 7 مسارات. باقي اعتماد الختامي والدفعة الأخيرة. وفرصة جديدة: عرض لمؤسسة سليمان الراجحي (2 نوفمبر).',
+   ph:[['ok','الاتفاقية موقعة 9 مارس'],['ok','اجتماعان تنسيقيان · مسح 20 مؤثرًا'],['ok','7 مسارات تحت «البناء السليم للأسرة»'],['ok','اكتمل 1 أكتوبر'],['wait','الختامي بانتظار الاعتماد']],
+   out:{pub:18,ok:0,wait:1,prod:0,plan:0}, views:16119320,
+   confirm:['استلام الدفعات الثلاث الأولى (336,000)','اعتماد المؤسسة للتقرير الختامي قبل الدفعة الأخيرة','اعتماد المؤسسة لتعديل المخرجات عن ملف المتابعة المركزي','حساب وحي: المتفق 7 مقاطع والمنشور 3','تسجيل فرصة مؤسسة سليمان الراجحي مشروعًا جديدًا؟'],
+   notion:'https://app.notion.com/p/420cc3c1790481c791a1ff138352ebf0', drive:'https://drive.google.com/drive/folders/1UUA6VnYETlgadoIbYd0cn29QCSRjccQh',
+   e:{full:'Influencer activation on youth issues', next:'Final report approval and last payment (84,000)', vat:'VAT incl. · 4 payments 20/30/30/20', client:'Turki Al-Buqami (projects manager)',
+      where:'Execution finished on 1 Oct and the final report was delivered on 16 Nov: 16,119,320 views against a target of 8,250,000 (195.4%), from 9 participations on 5 platforms across 7 tracks. Final-report approval and the last payment remain. New lead: a proposal to the Sulaiman Al-Rajhi Foundation (2 Nov).',
+      ph:['Agreement signed 9 March','Two coordination meetings · 20 influencers screened','7 tracks under “Healthy family building”','Completed 1 October','Final report awaits approval'],
+      confirm:['Receipt of the first three payments (336,000)','Foundation’s approval of the final report before the last payment','Foundation’s approval of output changes vs the central tracker','Wahy account: 7 videos agreed, 3 published','Register the Sulaiman Al-Rajhi lead as a new project?']},
+   tree:[
+     N(1,'مسار البناء السليم للأسرة','Healthy family building track',8250000,16119320,'done','مشاهدة · 195.4%','views · 195.4%'),
+     N(2,'حملة تفعيل المؤثرين','Influencer activation campaign',null,null,'done','9 مشاركات · 5 منصات','9 participations · 5 platforms'),
+     N(3,'الشباب والوعي بمسؤولياتهم تجاه أسرهم','Youth awareness of family duties',null,4992582,'done','مشاهدة','views'),
+     N(3,'الشباب وأهمية بناء الأسرة السليمة','Youth and building a healthy family',null,2967500,'done','مشاهدة','views'),
+     N(3,'الشباب والقدرة على قيادة الأسرة','Youth and leading a family',null,2676321,'done','مشاهدة','views'),
+     N(3,'التوازن النفسي للأسرة','Family emotional balance',null,2132421,'done','مشاهدة','views'),
+     N(3,'الشباب والزواج الناجح','Youth and a successful marriage',null,1730127,'done','مشاهدة','views'),
+     N(3,'الشباب ورعاية الأسرة','Youth and caring for the family',null,1091527,'done','مشاهدة','views'),
+     N(3,'الأسرة ورعاية أفرادها','The family caring for its members',null,528842,'done','مشاهدة','views')
+   ],
+   pay:[P('الدفعة 1 (20%)',84000,D(2026,4,1),'','Payment 1 (20%)'),P('الدفعة 2 (30%)',126000,D(2026,7,1),'','Payment 2 (30%)'),P('الدفعة 3 (30%)',126000,D(2026,10,1),'','Payment 3 (30%)'),P('الدفعة 4 (20%)',84000,D(2026,12,1),'','Payment 4 (20%)')]
+  }
 ];
-var BY = {}; CLIENTS.forEach(function(c){ BY[c.id] = c; c.soft = c.tint + '14'; });
-var PINNED = ['maknon','naqla','fatat20'];
-var TEAM = [
-  {n:'د. عبدالله صلاح الشهري', i:'عش', c:'#1A1833', role:'', email:'', phone:''},
-  {n:'م. مسفر معيض', i:'مم', c:'#8A3D6B', role:'', email:'', phone:''},
-  {n:'عبدالإله الوادعي', i:'عو', c:'#2B7F64', role:'', email:'', phone:''},
-  {n:'محمد بن فهد', i:'مف', c:'#0D7F9A', role:'', email:'', phone:''},
-  {n:'محمد هاني', i:'مه', c:'#B4652A', role:'', email:'', phone:''},
-  {n:'محمد أنس', i:'مأ', c:'#5B6488', role:'', email:'', phone:''},
-  {n:'عبدالله يحيى الشهري', i:'عي', c:'#7A5BB0', role:'', email:'', phone:''}
+var BY = {}; CLIENTS.forEach(function(c){ BY[c.id] = c; c.tint = '#1A1833'; c.soft = c.tint + '14'; });
+var PINNED = ['maknon','norah','sabeai'];
+
+/* حالة الدفعة: لا يوجد في نوشن ما يثبت استلام أي دفعة */
+function payState(p){ if (p.st==='rcv') return 'rcv'; if (p.st==='inv') return 'inv'; return p.d <= TODAY ? 'due' : 'later'; }
+var PAY_ST = {rcv:['مستلمة','p-ok'], inv:['فُوترت','p-done'], due:['مستحقة','p-warn'], later:['لم تستحق','p-mute']};
+CLIENTS.forEach(function(c){
+  var o = c.out; c.outTotal = o.pub+o.ok+o.wait+o.prod+o.plan; c.outDelivered = o.pub+o.ok+o.wait;
+  c.pct = c.outTotal ? Math.round(c.outDelivered/c.outTotal*100) : 0;
+});
+
+/* ===== المحاضر والاجتماعات — قاعدة «الاجتماعات» في نوشن ===== */
+function M(d,c,type,ph,t,dec,nx,e){ return {d:d,c:c,type:type,ph:ph,t:t,dec:dec,nx:nx,e:e}; }
+var MEETINGS = [
+  M(D(2026,11,16),'norah','متابعة','نقيس','تسليم التقرير المرحلي الأول وطلب الدفعة الثانية – دقائق رقمية','المطلوب من المؤسسة: اعتماد التقرير وصرف الدفعة الثانية (20,700)، واعتماد الضيف الرابع، واعتماد النسخ النهائية خلال 5 أيام عمل.','تصوير محور الأسرة والطفل 18 نوفمبر · إكمال التصوير قبل 30 نوفمبر · النشر كل 3 أيام حتى 18 ديسمبر',{t:'First progress report delivered, second payment requested – Digital Minutes',dec:'Asked the foundation to approve the report and release payment 2 (20,700), approve the fourth guest, and approve final cuts within 5 working days.',nx:'Film the family & child topic on 18 Nov · finish filming before 30 Nov · publish every 3 days until 18 Dec'}),
+  M(D(2026,11,16),'rajhi','ختامي','نقيس','تسليم التقرير الختامي','16,119,320 مشاهدة (195.4%) · اقتراح 4 مبادرات لاستدامة القيمة: نموذج عمل موثق، مكتبة مرئية، سفراء القضية، تأهيل المؤثرين.','اعتماد الختامي · الدفعة الأخيرة 1 ديسمبر',{t:'Final report delivered',dec:'16,119,320 views (195.4%) · 4 sustainability initiatives proposed: documented model, video library, cause ambassadors, influencer training.',nx:'Final report approval · last payment 1 Dec'}),
+  M(D(2026,11,9),'ithraa','متابعة','ننفذ','استلام ملفات الشركة','استلمنا من عبدالله الحسيني ملفات: المنصات وسياسة النشر، الخطة التشغيلية، معرض الكتاب، المنح والمشاريع، العضويات، العلاقات العامة.','',{t:'Company files received',dec:'Received from Abdullah Al-Husaini: platforms & publishing policy, operating plan, book fair, grants & projects, memberships, PR.',nx:''}),
+  M(D(2026,11,9),'maknon','اعتماد','نبتكر','رفع التصور القادم للمبادرات للاعتماد','رُفع تصور ثلاث مبادرات خلال 4 أشهر (أين وصل فاصل مصحفك؟، لقاءات عفوية مع الأطفال، سلاسل قرآنية) مع دليل المبادرات. بانتظار الاعتماد.','بعد الاعتماد: اجتماع افتتاحي، اعتماد الهويات، مواقع وموافقات التصوير، تقويم النشر',{t:'Next initiatives plan submitted for approval',dec:'Submitted three initiatives over 4 months with an initiatives guide. Awaiting approval.',nx:'After approval: kick-off, identities, filming locations and permits, publishing calendar'}),
+  M(D(2026,11,9),'sabeai','اعتماد','ننفذ','توقيع الخطة التنفيذية','توقيع الخطة التنفيذية والمالية (مرجع DR-2026/0299) بموازنة 831,000 ريال على 7 دفعات.','تحديث نسب الإنجاز في الخطة · رصد مشاهدات المقاطع المنفذة',{t:'Execution plan signed',dec:'Execution and financial plan signed (ref. DR-2026/0299): 831,000 SAR over 7 payments.',nx:'Update progress in the plan · track views of finished videos'}),
+  M(D(2026,10,19),'sabeai','اعتماد','نبتكر','تسليم نموذج إطار المحتوى','تسليم نموذج إطار المحتوى لتفعيل الكفاءات + نموذج مذكرة التفاهم مع الكفاءات.','اعتماد الإطار · توقيع مذكرات التفاهم',{t:'Content framework delivered',dec:'Delivered the talent content framework and the MoU template.',nx:'Framework approval · sign MoUs'}),
+  M(D(2026,10,11),'norah','اعتماد','نبتكر','اعتماد نصوص الدقائق الاثنتي عشرة والهوية','أُرسلت النصوص الاثنا عشر وتحليل القضايا والهوية البصرية واعتمدتها المؤسسة. التصور: 4 محاور و4 ضيوف.','تأكيد الضيوف وجدولة التصوير مع إذاعة مختلف',{t:'12 minute scripts and identity approved',dec:'Scripts, issue analysis and visual identity sent and approved. Plan: 4 topics, 4 guests.',nx:'Confirm guests and schedule filming with Mukhtalif Radio'}),
+  M(D(2026,10,8),'dwn','ختامي','نقيس','تسليم التقرير الختامي وتعديلاته','تسليم الختامي 8 أكتوبر (40 مقطعًا، 5,454,301 مشاهدة) ثم تعديلات المحتوى 20 أكتوبر.','اعتماد الختامي · استلام الدفعة الأخيرة · إكمال حلقات خلف القحطاني',{t:'Final report and edits delivered',dec:'Final report on 8 Oct (40 videos, 5,454,301 views), content edits on 20 Oct.',nx:'Approval · last payment · finish Khalaf Al-Qahtani episodes'}),
+  M(D(2026,10,6),'ithraa','اعتماد','ننفذ','تسليم ملفات الوقف والمشاريع','تسليم دليل المسوق وفرصة الوقف العقاري، وملفات مشاريع المانحين (تفريغ الكوادر، تطوير المناهج)، ووثائق 3 مبادرات.','التسويق للمانحين · متابعة الفرص',{t:'Endowment and project files delivered',dec:'Delivered the marketer guide and real-estate endowment, donor project files and documents for 3 initiatives.',nx:'Market to donors · follow up leads'}),
+  M(D(2026,10,1),'maknon','متابعة','نقيس','تسليم تقرير نتائج حملة يا حظنا','648,110 ظهور، 8,157 دخول للموقع، 25,037 مشاهدة للصفحة، 8,890 زيارة للخريطة. إقفال الأثر مرتبط برقم التسجيلات المكتملة.','طلب رقم التسجيلات · اعتماد نظام قياس (UTM، حقل المصدر، حدث التحويل)',{t:'Ya Hathana results report delivered',dec:'648,110 impressions, 8,157 site visits, 25,037 page views, 8,890 map visits. Closing impact needs completed registrations.',nx:'Request registrations · adopt tracking (UTM, source field, conversion event)'}),
+  M(D(2026,10,1),'sabeai','اعتماد','نبتكر','تسليم الدراسة وفريق العمل واللجنة الاستشارية','تسليم دراسة واقع التأثير وصناعة المحتوى مع القائمة المرشحة (15 اسمًا) وتشكيل فريق العمل واللجنة الاستشارية.','استكمال رصد الأسماء الثمانية · جلسة اعتماد القائمة',{t:'Study, team and advisory committee delivered',dec:'Delivered the influence study with a 15-name shortlist, plus the team and advisory committee.',nx:'Finish screening 8 names · shortlist approval session'}),
+  M(D(2026,9,9),'dwn','متابعة','ننفذ','التقرير المرحلي الثاني','تسليم التقرير المرحلي الثاني (رصد 25 أغسطس: 554,864 مشاهدة).','نشر المقاطع الباقية · إعداد الختامي',{t:'Second progress report',dec:'Delivered progress report 2 (tracked 25 Aug: 554,864 views).',nx:'Publish remaining videos · prepare final report'}),
+  M(D(2026,9,9),'fatat20','انطلاق','نتواصل','توقيع الاتفاقية','توقيع اتفاقية «وسم» و«صحبة»: 35,000 ريال غير شاملة الضريبة، 4 أشهر من 1 أكتوبر، دفعتان 50/50.','اختيار المؤثرين · اعتماد الأفكار والنصوص قبل التصوير',{t:'Agreement signed',dec:'Wasm & Suhba agreement: 35,000 SAR before VAT, 4 months from 1 Oct, two payments 50/50.',nx:'Choose influencers · approve ideas and scripts before filming'}),
+  M(D(2026,8,18),'norah','اعتماد','نفهم','اعتماد الخطة التنفيذية مع المؤسسة','توقيع الخطة التنفيذية للمشروعين، واعتماد الجدول من أغسطس 2026 إلى يناير 2027، ومواعيد الدفعات العشر (140,000 قبل الضريبة).','التصور العام للموسمين · ملف لكل حلقة ودقيقة · التعاقد مع فريق الإنتاج',{t:'Execution plan approved with the foundation',dec:'Plans for both programs signed; schedule Aug 2026 – Jan 2027 and ten payments (140,000 before VAT) approved.',nx:'Season outline · a file per episode and minute · contract the production team'}),
+  M(D(2026,8,15),'ithraa','اعتماد','نفهم','تسليم الخطة التنفيذية','تسليم خطة العمل التنفيذية للإعلام والعلاقات العامة (مساران، 16 مبادرة) مع جدول جانت 7 أشهر.','إطلاق حملة بداية الدراسة 23 أغسطس',{t:'Execution plan delivered',dec:'Media & PR execution plan (2 tracks, 16 initiatives) with a 7-month Gantt.',nx:'Launch the back-to-school campaign on 23 Aug'}),
+  M(D(2026,8,2),'ithraa','داخلي','نبتكر','ورشة أفكار معرض الكتاب','ورشة أفكار لحملة معرض الكتاب وأنشطة الجامعات.','',{t:'Book fair ideas workshop',dec:'Ideas workshop for the book-fair campaign and university activities.',nx:''}),
+  M(D(2026,7,19),'sabeai','انطلاق','نفهم','الاجتماع الأول لانطلاق المشروع','الالتزام بالخطة التنفيذية والمؤشرات · نقاش عن المؤثرين المقترحين · اجتماع دوري الاثنين كل أسبوعين.','اقتراح قائمة المؤثرين · جدولة الاجتماع الدوري',{t:'Project kick-off meeting',dec:'Commit to the plan and indicators · discussed proposed influencers · biweekly Monday meeting.',nx:'Propose influencer list · schedule the recurring meeting'}),
+  M(D(2026,7,12),'maknon','اعتماد','نتواصل','توقيع عقد الخدمات الإعلامية','عقد سنة (12 يوليو 2026 – 10 يوليو 2027) بـ402,504 شامل الضريبة، دفعات شهرية 33,542 مقابل المخرجات المنفذة.','الخطة الشهرية وتقويم المحتوى قبل كل شهر بـ5 أيام عمل',{t:'Media services contract signed',dec:'One-year contract (12 Jul 2026 – 10 Jul 2027), 402,504 incl. VAT, monthly 33,542 against delivered outputs.',nx:'Monthly plan and content calendar 5 working days before each month'}),
+  M(D(2026,7,12),'dwn','متابعة','ننفذ','تسليم تقرير الإنجاز الأول','الاتفاق مع 5 مؤثرين · نشر أول حلقة لربيع القحطاني · اكتمال تصوير سلسلة خلف القحطاني.','استكمال التصوير والمونتاج · جدولة النشر · رصد التفاعل',{t:'First achievement report delivered',dec:'Agreed with 5 influencers · first Rabee Al-Qahtani episode live · Khalaf Al-Qahtani series filmed.',nx:'Finish filming and editing · schedule publishing · track engagement'}),
+  M(D(2026,6,14),'ithraa','انطلاق','نتواصل','توقيع الاتفاقية','اتفاقية خدمات التسويق والعلاقات العامة: 20 مهمة بمستهدفات، قيمة مرتبطة بالإنجاز (حتى 286,350)، 4 دفعات × 25%.','الخطة التنفيذية · تعيين ضابط اتصال من الطرفين',{t:'Agreement signed',dec:'Marketing & PR agreement: 20 targeted tasks, value tied to achievement (up to 286,350), 4 × 25%.',nx:'Execution plan · liaison officer on both sides'}),
+  M(D(2026,4,21),'rajhi','متابعة','ننفذ','الاجتماع التنسيقي الثاني','استعراض التواصل مع المؤثرين والبودكاست · تقرير مبسط نهاية كل شهر · الاجتماعات بحسب الحاجة.','خطة متابعة واضحة · تحويل التواصلات إلى تعاقدات',{t:'Second coordination meeting',dec:'Reviewed influencer and podcast outreach · simple monthly report · meetings only as needed.',nx:'Clear follow-up plan · turn outreach into contracts'}),
+  M(D(2026,3,31),'dwn','انطلاق','نتواصل','توقيع الاتفاقية','اتفاقية تفعيل المؤثرين مع جمعية أكفاء الشبابية: 200,000 ريال شاملة الضريبة، 8 أشهر من 1 أبريل، 3 دفعات 40/20/40.','اختيار المؤثرين والمواضيع',{t:'Agreement signed',dec:'Influencer activation with Akfaa Youth Association: 200,000 incl. VAT, 8 months from 1 Apr, 3 payments 40/20/40.',nx:'Choose influencers and topics'}),
+  M(D(2026,3,9),'rajhi','اعتماد','نتواصل','توقيع الاتفاقية','اتفاقية تفعيل المؤثرين في قضايا الشباب: 420,000 ريال، 4 دفعات، غرامة 1% أسبوعيًا بحد 20%، تقارير شهرية.','الانطلاق 1 أبريل',{t:'Agreement signed',dec:'Youth-issues influencer agreement: 420,000 SAR, 4 payments, 1% weekly penalty capped at 20%, monthly reports.',nx:'Start 1 April'}),
+  M(D(2026,2,2),'rajhi','انطلاق','نتواصل','الاجتماع التنسيقي الأول','الإطار: الزواج والبناء السليم للأسرة · ملف مخرجات بهوية موحدة · تنويع المحتوى حسب المنصة · المدة 8 أشهر بعد رمضان.','معايير ترشيح المؤثرين · ملف المخرجات',{t:'First coordination meeting',dec:'Frame: marriage and healthy family building · unified output identity · content per platform · 8 months after Ramadan.',nx:'Influencer criteria · outputs file'})
 ];
 
-var TASKS = [
-  {id:'t1', t:'مراجعة مونتاج المقطع الثالث', c:'fatat20', time:'9:30 – 10:30 ص', role:'المونتاج', done:true},
-  {id:'t2', t:'اجتماع البريف مع العميل', c:'jathwa', time:'11:00 – 12:00 م', role:'مدير الحساب', done:false},
-  {id:'t3', t:'كتابة منشورات الأسبوع', c:'maknon', time:'12:30 – 2:00 م', role:'المحتوى', done:true},
-  {id:'t4', t:'تجهيز أسئلة ورشة الفهم', c:'sabeai', time:'2:00 – 3:00 م', role:'الاستراتيجية', done:false},
-  {id:'t5', t:'مراجعة مسودة العلاقات العامة', c:'ithraa', time:'3:30 – 4:30 م', role:'مدير الحساب', done:false},
-  {id:'t6', t:'تجهيز سكربت الحلقة الثانية', c:'norah', time:'5:00 – 6:00 م', role:'المحتوى', done:false}
+/* ===== المتابعات المفتوحة على مسار المراحل (نفهم ← نقيس) + الفرص في «نتواصل» ===== */
+function K(id,ph,c,t,due,who,e){ return {id:id,ph:ph,c:c,t:t,due:due,who:who,e:e}; }
+var KANBAN_ITEMS = [
+  K('k1',2,'fatat20','اختيار المؤثرين واعتماد خطة التنفيذ',null,'يُحدد','Choose influencers and approve the execution plan'),
+  K('k2',2,'maknon','الخطة الشهرية وتقويم محتوى ديسمبر',D(2026,11,24),'د. عبدالله الشهري','Monthly plan and December content calendar'),
+  K('k3',3,'maknon','متابعة اعتماد التصور القادم ومحتوى الحملتين',null,'د. عبدالله الشهري','Follow up approval of the next plan and two campaigns'),
+  K('k4',3,'sabeai','اعتماد الدراسة والإطار + رصد الأسماء الثمانية',null,'م. مسفر آل سالم','Approve study and framework + screen 8 names'),
+  K('k5',3,'norah','توثيق اعتماد محاور حلقات البودكاست',null,'م. عبدالإله آل سالم','Document approval of podcast topics'),
+  K('k6',3,'fatat20','اعتماد الأفكار والنصوص قبل التصوير',null,'يُحدد','Approve ideas and scripts before filming'),
+  K('k7',4,'norah','نشر الدقائق الرقمية كل 3 أيام',D(2026,12,18),'م. عبدالإله آل سالم','Publish a digital minute every 3 days'),
+  K('k8',4,'norah','مونتاج حلقات البودكاست الست',null,'إذاعة مختلف','Edit the six podcast episodes'),
+  K('k9',4,'sabeai','المقاطع الست المتبقية + 60 منشورًا',null,'م. مسفر آل سالم','Remaining 6 videos + 60 posts'),
+  K('k10',4,'dwn','الحلقات الثلاث لخلف القحطاني',D(2026,11,30),'د. عبدالله الشهري','Three Khalaf Al-Qahtani episodes'),
+  K('k11',4,'ithraa','توثيق حملتي بداية الدراسة ومعرض الكتاب',null,'م. مسفر آل سالم','Document the back-to-school and book-fair campaigns'),
+  K('k12',5,'rajhi','اعتماد الختامي واستلام الدفعة الأخيرة',D(2026,12,1),'م. عبدالإله آل سالم','Final report approval and last payment'),
+  K('k13',5,'dwn','اعتماد الختامي واستلام الدفعات',D(2026,11,30),'د. عبدالله الشهري','Final report approval and payments'),
+  K('k14',5,'maknon','تقارير الحصر وقياس الأثر الشهرية',D(2026,11,30),'د. عبدالله الشهري','Monthly impact reports'),
+  K('k15',5,'ithraa','التقرير الربعي الثاني',D(2026,12,14),'م. مسفر آل سالم','Second quarterly report'),
+  K('k16',5,'norah','اعتماد التقرير المرحلي الأول – دقائق رقمية',null,'م. عبدالإله آل سالم','Approval of progress report 1 – Digital Minutes'),
+  K('k17',5,'sabeai','رصد مشاهدات المقاطع الـ24',null,'م. مسفر آل سالم','Track views of the 24 videos')
 ];
-var FEED = [
-  ['fatat20','تم رفع النسخة الثانية من المقطع الثالث للمراجعة','قبل 25 دقيقة'],
-  ['maknon','اعتمد العميل تصاميم منشورات الأسبوع','قبل ساعة'],
-  ['naqla','اكتمل جمع أرقام التقرير الشهري','قبل 3 ساعات'],
-  ['ithraa','أُرسلت مسودة خطة العلاقات العامة للمراجعة الداخلية','أمس'],
-  ['norah','تم حجز الاستوديو لتسجيل الحلقة الثانية','أمس']
+/* الشراكات والأعمال — المرحلة في نوشن */
+function O(t,stage,val,note,e,ne){ return {t:t,stage:stage,val:val,note:note,e:e,ne:ne}; }
+var OPPS = [
+  O('تفعيل المؤثرين في المجتمع — أكفاء','عرض مقدم',200000,'مسودة عقد 31 مارس · يحتاج تأكيد الحالة','Community influencer activation — Akfaa','Draft contract 31 Mar · status to confirm'),
+  O('تفعيل المؤثرين — مؤسسة سليمان الراجحي','عرض مقدم',null,'العرض 2 نوفمبر · لم يُسجَّل بعد','Influencer activation — Sulaiman Al-Rajhi Foundation','Proposal 2 Nov · not registered yet'),
+  O('عرض فني ومالي — مروج الأهلية','عرض مقدم',null,'العرض 10 يونيو بلا حالة مسجلة','Technical & financial proposal — Murooj','Proposal 10 Jun, no status recorded'),
+  O('إدارة حسابات ومؤثرين — مكنون','عرض مقدم',null,'العرض تحت دراسة الجمعية','Accounts & influencers — Maknoon','Under the association’s review'),
+  O('تبني المؤثرين — السبيعي','عرض مقدم',null,'بانتظار توقيع العقد','Influencer adoption — Al-Subaie','Awaiting contract signature'),
+  O('إنشاء إصدارات وتأسيس قسم — أريب','عرض مقدم',null,'العرض تحت دراسة الشركة','Publications & new unit — Areeb','Under the company’s review'),
+  O('مشروع نقلة','تم التواصل',null,'','Naqla project',''),
+  O('تصوير بودكاست — مجمع إرادة','تم التواصل',null,'قيد التجهيز','Podcast filming — Erada complex','In preparation')
 ];
-function K(t,c,due,who){ return {t:t,c:c,due:due,who:who}; }
-var KANBAN = [
-  {name:'نفهم', c:'#B9B6C6', items:[K('ورشة الفهم مع فريق المؤسسة','sabeai','22 نوفمبر','مدير الحساب'),K('اجتماع البريف وتحديد النطاق','jathwa','18 نوفمبر','مدير الحساب')]},
-  {name:'نبتكر', c:'#E2BEBA', items:[K('مسودة خطة العلاقات العامة','ithraa','19 نوفمبر','الاستراتيجية'),K('أفكار حملة رمضان','maknon','25 نوفمبر','الإبداع')]},
-  {name:'ننفّذ', c:'#E59758', items:[K('مونتاج المقطع الثالث','fatat20','17 نوفمبر','المونتاج'),K('تسجيل الحلقة الثانية','norah','26 نوفمبر','الإنتاج'),K('تصاميم منشورات ديسمبر','maknon','24 نوفمبر','التصميم')]},
-  {name:'نقيس', c:'#1A1833', items:[K('التقرير الشهري لنوفمبر','naqla','30 نوفمبر','التحليل'),K('قياس أداء الحملة السابقة','maknon','2 ديسمبر','التحليل')]}
-];
-var TL = [ /* start/end = day index 0..6 for 15–21 Nov */
-  {t:'جلسة أفكار حملة رمضان', c:'maknon', s:0, e:1, bg:'#1A1833', fg:'#F3ECE3'},
-  {t:'مونتاج المقطع الثالث', c:'fatat20', s:0, e:2, bg:'#5F294A', fg:'#F3ECE3'},
-  {t:'مسودة خطة العلاقات العامة', c:'ithraa', s:1, e:4, bg:'#E59758', fg:'#1A1833'},
-  {t:'اجتماع البريف', c:'jathwa', s:3, e:3, bg:'#E2BEBA', fg:'#1A1833'},
-  {t:'كتابة سكربت الحلقة الثانية', c:'norah', s:2, e:4, bg:'#EFEEF5', fg:'#1A1833'},
-  {t:'تصاميم منشورات ديسمبر', c:'maknon', s:3, e:4, bg:'#1A1833', fg:'#F3ECE3'}
-];
-var OKRS = [
-  {t:'نسلّم كل عمل في وقته وبجودة ثابتة.', krs:[['التسليم في الموعد 90%','86%',96],['جولات التعديل جولتان أو أقل','2.3',70],['اعتماد الخطة الشهرية قبل بداية الشهر بخمسة أيام','4 / 7',57]]},
-  {t:'نثبت أثر كل حملة بالأرقام.', krs:[['تقرير شهري لكل عقد مستمر','5 / 6',83],['قياس قبلي وبعدي لكل حملة','3 / 5',60]]},
-  {t:'ننمّي المحفظة ونحافظ على عملائنا.', krs:[['3 عملاء جدد هذا الربع','1 / 3',33],['تجديد العقود السنوية','قيد التفاوض',40]]}
+var OPP_IDEAS = 6, OPP_LOST = 3; /* أفكار: العلاوي، دليل تيسير الكتب، حلقات إبراهيم محمد، جزيل، عمار بن ناصر، نكهة تهامية · متوقفة: ربيز، التحفيظ بالشرقية، غرفة أبها */
+
+var TASKS = KANBAN_ITEMS.map(function(k){ return {id:k.id, t:k.t, c:k.c, due:k.due, role:k.who, done:false, e:k.e}; });
+
+/* ===== التقويم: الدفعات + مواعيد التقارير + نهايات العقود + الاجتماعات ===== */
+var EVENTS = [];
+CLIENTS.forEach(function(c){
+  c.pay.forEach(function(p){ EVENTS.push({d:p.d, c:c.id, k:'دفعة', t:p.n+' · '+nf(p.amt), te:p.e+' · '+nf(p.amt), pay:p}); });
+  EVENTS.push({d:c.end, c:c.id, k:'نهاية العقد', t:'نهاية مدة العقد', te:'Contract end'});
+});
+[[D(2026,7,31),'maknon','تقرير الحصر – يوليو','Impact report – July'],[D(2026,8,31),'maknon','تقرير الحصر – أغسطس','Impact report – August'],[D(2026,9,30),'maknon','تقرير الحصر – سبتمبر','Impact report – September'],[D(2026,10,31),'maknon','تقرير الحصر – أكتوبر','Impact report – October'],[D(2026,11,30),'maknon','تقرير الحصر – نوفمبر','Impact report – November'],
+ [D(2026,8,23),'ithraa','إطلاق حملة بداية الدراسة','Back-to-school campaign launch'],[D(2026,9,14),'ithraa','التقرير الربعي الأول','First quarterly report'],[D(2026,12,14),'ithraa','التقرير الربعي الثاني','Second quarterly report'],[D(2027,2,28),'ithraa','التقرير الختامي','Final report'],
+ [D(2026,12,18),'norah','آخر الدقائق الرقمية','Last digital minute'],[D(2027,1,31),'fatat20','التقرير النهائي والمخرجات','Final report and outputs'],[D(2027,7,21),'sabeai','التقرير الختامي','Final report']
+].forEach(function(x){ EVENTS.push({d:x[0], c:x[1], k:'تقرير', t:x[2], te:x[3]}); });
+MEETINGS.forEach(function(m){ EVENTS.push({d:m.d, c:m.c, k:'اجتماع', t:m.t, te:m.e.t}); });
+EVENTS.sort(function(a,b){ return a.d-b.d; });
+var EV_COL = {'دفعة':'#2F8A63','تقرير':'#E59758','نهاية العقد':'#B3261E','اجتماع':'#5F294A'};
+
+/* ===== آخر النشاط ===== */
+var FEED = MEETINGS.slice(0,7).map(function(m){ return {d:m.d, c:m.c, t:m.t, te:m.e.t}; });
+FEED.splice(2,0,{d:D(2026,11,15), c:'norah', t:'نُشرت أول دقيقة رقمية «الذكاء الاصطناعي والقيم» (7,023 مشاهدة)', te:'First digital minute “AI and values” published (7,023 views)'},
+                {d:D(2026,11,15), c:'maknon', t:'محتوى حملتي «السلف والقرآن» و«في كتاب مكنون» جاهز للاعتماد', te:'Content for two Maknoon campaigns ready for approval'});
+
+var TEAM = [
+  {n:'د. عبدالله صلاح الشهري', i:'عش', c:'#1A1833', role:'الرئيس التنفيذي', email:'ceo@amaadsm.com', phone:'', p:['maknon','dwn','fatat20']},
+  {n:'م. مسفر معيض', i:'مم', c:'#8A3D6B', role:'إدارة البرامج والمشاريع', email:'', phone:'', p:['sabeai','ithraa']},
+  {n:'عبدالإله الوادعي', i:'عو', c:'#2B7F64', role:'إدارة المحتوى', email:'', phone:'', p:['rajhi','norah']},
+  {n:'محمد بن فهد', i:'مف', c:'#0D7F9A', role:'إدارة الإنتاج', email:'', phone:'', p:[]},
+  {n:'محمد هاني', i:'مه', c:'#B4652A', role:'التسويق', email:'', phone:'', p:[]},
+  {n:'محمد أنس', i:'مأ', c:'#5B6488', role:'مساعد إداري', email:'', phone:'', p:['sabeai']},
+  {n:'عبدالله يحيى الشهري', i:'عي', c:'#7A5BB0', role:'الشراكات والأعمال', email:'', phone:'', p:[]}
 ];
 
 /* ---------- helpers ---------- */
 var LOGOS = {};
 var LOGO_SRC = {
   maknon:{src:'logos/maknon.png'}, ithraa:{src:'logos/ithraa.png'}, sabeai:{src:'logos/sabeai.png'},
-  fatat20:{src:'logos/fatat20.png'}, naqla:{src:'logos/naqla.png'}, jathwa:{src:'logos/jathwa.png', boxed:true}, norah:{src:'logos/norah.png'}
+  fatat20:{src:'logos/fatat20.png'}, norah:{src:'logos/norah.png'},
+  rajhi:{src:'https://s3-us-west-2.amazonaws.com/public.notion-static.com/43590638-6631-4177-b41d-2550c3e27786/image.png'},
+  dwn:{src:'https://s3-us-west-2.amazonaws.com/public.notion-static.com/72a9900f-ed0d-4d9c-8f7d-0fd6806ba8e7/image.png'}
 };
+/* أيقونات مشروعي الراجحي والضويان مرفوعة كإيموجي مخصص في نوشن */
+var ICON_SRC = { rajhi:LOGO_SRC.rajhi.src, dwn:LOGO_SRC.dwn.src };
 var BRAND = {
   maknon:{c:'#2B7F64', soft:'#EEF6F2', c2:'#BE9E68'}, ithraa:{c:'#626A85', soft:'#EFF0F5', c2:'#33A6B8'},
   sabeai:{c:'#0D7F9A', soft:'#EAF5F8', c2:'#7DC352'}, fatat20:{c:'#8E4E8E', soft:'#F6EEF6', c2:'#5BBDBD'},
-  naqla:{c:'#0B5C4E', soft:'#E9F8F2', c2:'#3EF5C0'}, jathwa:{c:'#1A1A5E', soft:'#F0F0F8', c2:'#F5C38B'},
+  dwn:{c:'#7A4E2D', soft:'#F6EFE9', c2:'#D9A441'}, rajhi:{c:'#1F4E79', soft:'#ECF2F8', c2:'#C8A15A'},
   norah:{c:'#0B8C87', soft:'#E8F6F5', c2:'#BE9A62'}
 };
 CLIENTS.forEach(function(c){ if (BRAND[c.id]){ c.tint = BRAND[c.id].c; c.soft = c.tint + '14'; } });
@@ -1254,12 +1652,14 @@ function hasLogo(c){ return !!(LOGOS[c.id] || (LOGO_SRC[c.id] && !BROKEN[c.id]))
 document.addEventListener('error', function(e){
   var t = e.target; if (!t || t.tagName !== 'IMG' || !t.dataset || !t.dataset.fb) return;
   var id = t.dataset.fb; BROKEN[id] = true;
-  var w = t.closest('[data-fbw]') || t; var span = document.createElement('span'); span.innerHTML = wordmark(BY[id]); w.replaceWith(span.firstChild);
+  var w = t.closest('[data-fbw]') || t; var span = document.createElement('span');
+  var cc = BY[id]; span.innerHTML = t.dataset.ic ? '<span class="ic-fb" style="--tint:'+cc.tint+'">'+esc(cc.name.replace(/^ال/,'').charAt(0))+'</span>' : wordmark(cc); w.replaceWith(span.firstChild);
 }, true);
 function pill(k){ var s = STATUS[k]; return '<span class="pill '+s.c+'">'+s.t+'</span>'; }
 function segs(p,n){ n = n||12; var on = Math.round(p/100*n), h=''; for (var i=0;i<n;i++) h += '<i class="'+(i<on?'on':'')+'"></i>'; return h; }
 function daysBetween(a,b){ return Math.round((b - a)/864e5); }
 function remaining(d){ var n = daysBetween(TODAY,d); if (n<0) return 'متأخر '+(-n===1?'يوم':-n+' أيام'); if (n===0) return 'اليوم'; if (n===1) return 'يوم واحد'; if (n===2) return 'يومان'; if (n<=10) return n+' أيام'; return n+' يومًا'; }
+function fd(d){ return d.getDate()+' '+MONTHS[d.getMonth()]+(d.getFullYear()!==TODAY.getFullYear()?' '+d.getFullYear():''); }
 function sameDay(a,b){ return a.getFullYear()===b.getFullYear() && a.getMonth()===b.getMonth() && a.getDate()===b.getDate(); }
 var I = {
   chev:'<svg class="ico sm" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>',
@@ -1275,19 +1675,20 @@ var I = {
   target:'<svg class="ico sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg>',
   doc:'<svg class="ico sm" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>',
   ok:'<svg class="ico sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>',
+  x:'<svg class="ico sm" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   upload:'<svg class="ico sm" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>'
 };
 function toast(msg){ var t=$('toast'); t.textContent=msg; t.classList.add('on'); clearTimeout(toast.h); toast.h=setTimeout(function(){t.classList.remove('on');},2600); }
 
 /* ---------- state ---------- */
 var S = { page:'overview', idx:0, auto:true, hover:false, pf:'all', tv:'board', selDay:null, calM:TODAY.getMonth(), calY:TODAY.getFullYear(), tf:'all', at:'today' };
-try { var saved = JSON.parse(localStorage.getItem('amaad-done')||'null'); if (saved) TASKS.forEach(function(t){ if (t.id in saved) t.done = saved[t.id]; }); } catch(e){}
+try { var saved = JSON.parse(localStorage.getItem('amaad-done2')||'null'); if (saved) TASKS.forEach(function(t){ if (t.id in saved) t.done = saved[t.id]; }); } catch(e){}
 
 /* ---------- header / greeting ---------- */
 function greet(){
   var h = new Date().getHours();
   $('greet').textContent = (h < 12 ? 'صباح الخير' : 'مساء الخير') + '، فريق آماد';
-  $('greetSub').textContent = 'هذه نظرة سريعة على مشاريعكم · ' + WD[TODAY.getDay()] + ' ' + TODAY.getDate() + ' ' + MONTHS[TODAY.getMonth()];
+  $('greetSub').textContent = 'هذه نظرة سريعة على مشاريعكم · ' + WD[TODAY.getDay()] + ' ' + TODAY.getDate() + ' ' + MONTHS[TODAY.getMonth()] + ' · البيانات من نوشن حتى ' + fd(SYNC);
   $('todayDate').textContent = WD[TODAY.getDay()] + '، ' + TODAY.getDate() + ' ' + MONTHS[TODAY.getMonth()];
 }
 
@@ -1316,20 +1717,21 @@ function openClient(id){
 }
 
 /* ---------- board ---------- */
+function stepCls(c,k){ return k<c.phase?'done':(k===c.phase?'now':''); }
 function renderBoard(anim){
   var c = CLIENTS[S.idx];
   var apply = function(){
     var sh = $('sheet'); sh.style.setProperty('--tint', c.tint);
     $('badge').innerHTML = icon(c);
-    $('sDesc').textContent = c.desc;
+    $('sDesc').innerHTML = '<span class="code">'+esc(c.code)+'</span> · '+esc(c.desc);
     $('sName').textContent = c.name;
-    $('sTags').textContent = c.services.join(' · ');
+    $('sTags').textContent = tx(c,'full');
     $('sStatus2').innerHTML = pill(c.status);
     $('sPhaseName').textContent = PHASES[c.phase-1];
-    $('sSteps').innerHTML = PHASES.map(function(p,i){ var k=i+1, cl = k<c.phase?'done':(k===c.phase?'now':''); return '<div class="bt '+cl+'"><i></i><span>'+p+'</span></div>'; }).join('');
+    $('sSteps').innerHTML = PHASES.map(function(p,i){ return '<div class="bt '+stepCls(c,i+1)+'"><i></i><span>'+p+'</span></div>'; }).join('');
     var C = 2*Math.PI*44;
-    $('sRing').innerHTML = '<svg width="108" height="108" viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="44" fill="none" stroke="#E9E6E0" stroke-width="9"/><circle cx="54" cy="54" r="44" fill="none" stroke="#E59758" stroke-width="9" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+(C*(1-c.pct/100)).toFixed(1)+'"/></svg><div><b>'+c.pct+'%</b><span>الإنجاز</span></div>';
-    $('sNext').innerHTML = '<span class="bn-l">التسليم القادم</span><b class="bn-t">'+esc(c.next)+'</b><span class="bn-d"><span>'+I.cal+c.due.getDate()+' '+MONTHS[c.due.getMonth()]+'</span><em>'+remaining(c.due)+'</em></span>';
+    $('sRing').innerHTML = '<svg width="108" height="108" viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="44" fill="none" stroke="#E9E6E0" stroke-width="9"/><circle cx="54" cy="54" r="44" fill="none" stroke="#E59758" stroke-width="9" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+(C*(1-c.pct/100)).toFixed(1)+'"/></svg><div><b>'+c.pct+'%</b><span>مسلّمة</span><small>'+c.outDelivered+' من '+c.outTotal+'</small></div>';
+    $('sNext').innerHTML = '<span class="bn-l">التسليم القادم</span><b class="bn-t">'+esc(tx(c,'next'))+'</b><span class="bn-d"><span>'+I.cal+fd(c.due)+'</span><em>'+remaining(c.due)+'</em></span>';
     $('bCount').textContent = (S.idx+1) + ' / ' + CLIENTS.length;
     $('dots').innerHTML = CLIENTS.map(function(x,i){ return '<button type="button" data-i="'+i+'" aria-label="عرض '+esc(x.name)+'" aria-current="'+(i===S.idx)+'"><i></i></button>'; }).join('');
     $('bPlay').innerHTML = S.auto ? I.pause : I.play;
@@ -1346,40 +1748,19 @@ function go(i, manual){ S.idx = (i + CLIENTS.length) % CLIENTS.length; if (manua
 $('bPrev').onclick = function(){ go(S.idx-1, true); };
 $('bNext').onclick = function(){ go(S.idx+1, true); };
 $('bPlay').onclick = function(){ S.auto = !S.auto; renderBoard(false); };
+$('sOpen').onclick = function(){ openProject(CLIENTS[S.idx].id); };
 $('dots').addEventListener('click', function(e){ var b=e.target.closest('button'); if (b) go(+b.dataset.i, true); });
 $('board').addEventListener('mouseenter', function(){ S.hover = true; });
 $('board').addEventListener('mouseleave', function(){ S.hover = false; });
-setInterval(function(){ if (S.auto && !S.hover && S.page==='overview' && !document.hidden) go(S.idx+1); }, 7000);
-
-/* ---------- mini tiles ---------- */
-function renderMinis(){
-  var weekEnd = new Date(TODAY); weekEnd.setDate(TODAY.getDate()+6);
-  var thisWeek = CLIENTS.filter(function(c){ return c.due >= TODAY && c.due <= weekEnd; }).length;
-  var warn = CLIENTS.filter(function(c){ return c.status==='warn'; }).length;
-  var late = CLIENTS.filter(function(c){ return c.status==='late'; }).length;
-  var tiles = [
-    [CLIENTS.length,'مشاريع نشطة',I.folder,'#EFEEF5','#1A1833','#projects'],
-    [thisWeek,'تسليمات هذا الأسبوع',I.send,'#FCF0E5','#B4652A','#tasks'],
-    [warn,'تحتاج متابعة',I.clock,'#F6EEF2','#5F294A','#projects'],
-    [late,'متأخر',I.alert,'#FBE8E6','#B3261E','#projects']
-  ];
-  $('minis').innerHTML = tiles.map(function(t){
-    return '<a class="mini" href="'+t[5]+'" style="--bg:'+t[3]+';--fg:'+t[4]+'"><span class="mi">'+t[2]+'</span><span><b>'+t[0]+'</b><small>'+t[1]+'</small></span><span class="chev">'+I.chev+'</span></a>';
-  }).join('');
-}
+setInterval(function(){ if (S.auto && !S.hover && S.page==='overview' && !document.hidden && !S.pf_open) go(S.idx+1); }, 7000);
 
 /* ---------- running project cards ---------- */
-var CARD_THEMES = [
-  {bg:'#1A1833', fg:'#F3ECE3', on:'#E59758', off:'rgba(243,236,227,.18)', glow:'rgba(229,151,88,.16)'},
-  {bg:'#E59758', fg:'#1A1833', on:'#1A1833', off:'rgba(26,24,51,.16)', glow:'rgba(255,255,255,.22)'},
-  {bg:'#5F294A', fg:'#F3ECE3', on:'#F3ECE3', off:'rgba(243,236,227,.2)', glow:'rgba(226,190,186,.18)'}
-];
-function icon(c){ return '<img src="icons/'+c.id+'.png" alt="شعار '+esc(c.name)+'" data-fb="'+c.id+'">'; }
+function icon(c){ return '<img src="'+(ICON_SRC[c.id]||('icons/'+c.id+'.png'))+'" alt="شعار '+esc(c.name)+'" data-fb="'+c.id+'" data-ic="1" referrerpolicy="no-referrer">'; }
 function renderRunning(){
-  var one = function(dup){ return CLIENTS.map(function(c,i){
+  var one = function(dup){ return CLIENTS.map(function(c){
     var br = BRAND[c.id] || {c:c.tint, soft:'#F4F2EE', c2:c.tint};
     return '<button type="button" class="pcard" data-id="'+c.id+'" '+(dup?'tabindex="-1" aria-hidden="true"':'aria-label="اعرض '+esc(c.name)+' في السبورة"')+' style="--b:'+br.c+';--b2:'+br.c2+';--bs:'+br.soft+'">'+
-      '<span class="ph"><span class="pi">'+icon(c)+'</span><span class="pdiv"></span><span class="pt"><h3>'+esc(c.name)+'</h3><span class="sv">'+esc(c.services.join(' · '))+'</span></span></span>'+
+      '<span class="ph"><span class="pi">'+icon(c)+'</span><span class="pdiv"></span><span class="pt"><h3>'+esc(c.name)+'</h3><span class="sv">'+esc(c.code)+' · '+PHASES[c.phase-1]+'</span></span></span>'+
       '</button>';
   }).join(''); };
   $('track').innerHTML = one(false) + one(true);
@@ -1388,6 +1769,7 @@ function renderRunning(){
 $('track').addEventListener('click', function(e){ var b = e.target.closest('.pcard'); if (b) openClient(b.dataset.id); });
 
 /* ---------- calendar & deadlines ---------- */
+function evOn(d){ return EVENTS.filter(function(x){ return sameDay(x.d,d); }); }
 function renderCal(){
   var y=S.calY, m=S.calM, first=new Date(y,m,1), n=new Date(y,m+1,0).getDate();
   $('calTitle').textContent = MONTHS[m] + ' ' + y;
@@ -1395,67 +1777,72 @@ function renderCal(){
   for (var i=0;i<first.getDay();i++) h += '<span class="day out"></span>';
   for (var d=1; d<=n; d++){
     var dt = new Date(y,m,d), wk = dt.getDay()===5 || dt.getDay()===6;
-    var hits = CLIENTS.filter(function(c){ return sameDay(c.due,dt); });
+    var hits = evOn(dt);
     var cls = 'day' + (wk?' wknd':'') + (sameDay(dt,TODAY)?' today':'') + (S.selDay && sameDay(dt,S.selDay)?' sel':'');
-    var dot = hits.length ? '<i style="--dot:'+STATUS[hits[0].status].dot+'"></i>' : '';
-    var lbl = d + ' ' + MONTHS[m] + (hits.length ? '، ' + hits.length + ' تسليم' : '');
+    var dot = hits.length ? '<i style="--dot:'+EV_COL[hits[0].k]+'"></i>' : '';
+    var lbl = d + ' ' + MONTHS[m] + (hits.length ? '، ' + hits.length + ' موعد' : '');
     h += '<button type="button" class="'+cls+'" data-d="'+d+'" aria-label="'+lbl+'">'+d+dot+'</button>';
   }
   $('calGrid').innerHTML = h;
+  $('calLegend').innerHTML = Object.keys(EV_COL).map(function(k){ return '<span><i style="--c:'+EV_COL[k]+'"></i>'+k+'</span>'; }).join('');
 }
 $('calGrid').addEventListener('click', function(e){ var b=e.target.closest('[data-d]'); if(!b) return; S.selDay = new Date(S.calY,S.calM,+b.dataset.d); renderCal(); renderDeadlines(); });
 $('calPrev').onclick = function(){ S.calM--; if (S.calM<0){S.calM=11;S.calY--;} renderCal(); };
 $('calNext').onclick = function(){ S.calM++; if (S.calM>11){S.calM=0;S.calY++;} renderCal(); };
 $('dlReset').onclick = function(){ S.selDay=null; renderCal(); renderDeadlines(); };
+function evTitle(x){ return LANG==='en' && x.te ? x.te : x.t; }
 function renderDeadlines(){
   var list;
   if (S.selDay){
-    list = CLIENTS.filter(function(c){ return sameDay(c.due,S.selDay); });
-    $('dlTitle').textContent = 'تسليمات ' + S.selDay.getDate() + ' ' + MONTHS[S.selDay.getMonth()];
+    list = evOn(S.selDay);
+    $('dlTitle').textContent = 'مواعيد ' + S.selDay.getDate() + ' ' + MONTHS[S.selDay.getMonth()];
     $('dlReset').hidden = false;
   } else {
-    list = CLIENTS.filter(function(c){ return c.due >= TODAY; }).sort(function(a,b){ return a.due-b.due; }).slice(0,4);
-    $('dlTitle').textContent = 'التسليمات القادمة';
+    list = EVENTS.filter(function(x){ return x.d >= TODAY && x.k!=='اجتماع'; }).slice(0,6);
+    $('dlTitle').textContent = 'المواعيد القادمة';
     $('dlReset').hidden = true;
   }
-  if (!list.length){ $('dls').innerHTML = '<div class="empty">لا توجد تسليمات في هذا اليوم.</div>'; return; }
-  $('dls').innerHTML = list.map(function(c){
-    var total = Math.max(1, daysBetween(c.start, c.due)), gone = Math.min(total, Math.max(0, daysBetween(c.start, TODAY)));
-    var p = Math.round(gone/total*100), col = STATUS[c.status].dot;
-    return '<article class="dl" style="--tint:'+c.tint+'"><div class="dl-top"><span class="ring" style="--dot:'+col+'"></span>'+esc(c.next)+'<span class="chip">'+c.kind+'</span></div>'+
-      '<div class="dl-date"><b>'+c.due.getDate()+'</b><span>'+MONTHS[c.due.getMonth()]+' · '+WD[c.due.getDay()]+'</span></div>'+
-      '<div class="dl-client"><i></i>'+esc(c.name)+'</div>'+
-      '<div class="dl-rem"><span>المتبقي</span><b>'+remaining(c.due)+'</b></div><div class="bar"><i style="width:'+p+'%;--c:'+col+'"></i></div></article>';
+  if (!list.length){ $('dls').innerHTML = '<div class="empty">لا توجد مواعيد في هذا اليوم.</div>'; return; }
+  $('dls').innerHTML = list.map(function(x){
+    var c = BY[x.c], total = Math.max(1, daysBetween(c.start, c.end)), gone = Math.min(total, Math.max(0, daysBetween(c.start, TODAY)));
+    var p = Math.round(gone/total*100), col = EV_COL[x.k];
+    return '<article class="dl" style="--tint:'+c.tint+'"><div class="dl-top"><span class="ring" style="--dot:'+col+'"></span>'+esc(evTitle(x))+'<span class="chip">'+x.k+'</span></div>'+
+      '<div class="dl-date"><b>'+x.d.getDate()+'</b><span>'+MONTHS[x.d.getMonth()]+' '+x.d.getFullYear()+' · '+WD[x.d.getDay()]+'</span></div>'+
+      '<div class="dl-client"><i></i>'+esc(c.name)+' · '+esc(c.code)+'</div>'+
+      '<div class="dl-rem"><span>'+(x.d<TODAY?'مضى':'المتبقي')+'</span><b>'+remaining(x.d)+'</b></div><div class="bar" title="مدة العقد المنقضية"><i style="width:'+p+'%;--c:'+col+'"></i></div></article>';
   }).join('');
 }
 
-/* ---------- aside: today tasks & feed ---------- */
+/* ---------- aside: follow-ups & feed ---------- */
+function dueLabel(d){ return d ? fd(d) + ' · ' + remaining(d) : 'بدون موعد'; }
 function renderTasks(){
   var all = TASKS.length, open = TASKS.filter(function(t){return !t.done;}).length, done = all-open;
   var F = [['all','الكل',all],['open','مفتوحة',open],['done','منجزة',done]];
   $('tFilt').innerHTML = F.map(function(f){ return '<button type="button" data-f="'+f[0]+'" aria-pressed="'+(S.tf===f[0])+'">'+f[1]+'<em>'+f[2]+'</em></button>'; }).join('');
   var list = TASKS.filter(function(t){ return S.tf==='all' || (S.tf==='open' ? !t.done : t.done); });
   $('tasks').innerHTML = list.length ? list.map(function(t){
-    var c = BY[t.c];
-    return '<article class="tk'+(t.done?' done':'')+'" style="--tint:'+c.tint+';--tint-soft:'+c.soft+'"><div class="tk-top"><button type="button" class="check" data-t="'+t.id+'" aria-pressed="'+t.done+'" aria-label="'+(t.done?'إلغاء إنجاز':'إنجاز')+' '+esc(t.t)+'">'+I.check+'</button><div><b>'+esc(t.t)+'</b><small>'+esc(c.name)+'</small></div></div>'+
-      '<div class="tk-foot"><span>اليوم · '+esc(t.time)+'</span><span class="role"><i>'+esc(t.role.charAt(0))+'</i>'+esc(t.role)+'</span></div></article>';
-  }).join('') : '<div class="empty">لا توجد مهام هنا.</div>';
+    var c = BY[t.c], late = t.due && t.due < TODAY && !t.done;
+    return '<article class="tk'+(t.done?' done':'')+'" style="--tint:'+c.tint+';--tint-soft:'+c.soft+'"><div class="tk-top"><button type="button" class="check" data-t="'+t.id+'" aria-pressed="'+t.done+'" aria-label="'+(t.done?'إلغاء إنجاز':'إنجاز')+' '+esc(LANG==='en'&&t.e?t.e:t.t)+'">'+I.check+'</button><div><b>'+esc(LANG==='en'&&t.e?t.e:t.t)+'</b><small>'+esc(c.name)+' · '+esc(c.code)+'</small></div></div>'+
+      '<div class="tk-foot"><span'+(late?' class="late"':'')+'>'+dueLabel(t.due)+'</span><span class="role"><i>'+esc(t.role.replace(/^(د\.|م\.)\s*/,'').charAt(0))+'</i>'+esc(t.role)+'</span></div></article>';
+  }).join('') : '<div class="empty">لا توجد متابعات هنا.</div>';
 }
+function saveDone(){ try { var m={}; TASKS.forEach(function(t){ m[t.id]=t.done; }); localStorage.setItem('amaad-done2', JSON.stringify(m)); } catch(err){} }
 $('tFilt').addEventListener('click', function(e){ var b=e.target.closest('[data-f]'); if(b){ S.tf=b.dataset.f; renderTasks(); } });
 $('tasks').addEventListener('click', function(e){
   var b = e.target.closest('[data-t]'); if (!b) return;
   TASKS.forEach(function(t){ if (t.id===b.dataset.t) t.done = !t.done; });
-  try { var m={}; TASKS.forEach(function(t){ m[t.id]=t.done; }); localStorage.setItem('amaad-done', JSON.stringify(m)); } catch(err){}
-  renderTasks();
+  saveDone(); renderTasks(); renderTiles();
 });
 $('addBtn').onclick = function(){ $('addRow').classList.toggle('on'); if ($('addRow').classList.contains('on')) $('addInput').focus(); };
 $('addRow').addEventListener('submit', function(e){
   e.preventDefault(); var v = $('addInput').value.trim(); if (!v) return;
-  TASKS.unshift({id:'n'+Date.now(), t:v, c:CLIENTS[S.idx].id, time:'بدون وقت', role:'الفريق', done:false});
-  $('addInput').value=''; $('addRow').classList.remove('on'); S.tf='all'; renderTasks(); toast('أُضيفت المهمة إلى '+CLIENTS[S.idx].name);
+  TASKS.unshift({id:'n'+Date.now(), t:v, c:CLIENTS[S.idx].id, due:null, role:'الفريق', done:false});
+  $('addInput').value=''; $('addRow').classList.remove('on'); S.tf='all'; renderTasks(); renderTiles(); toast('أُضيفت المتابعة إلى '+CLIENTS[S.idx].name);
 });
+function ago(d){ var n = daysBetween(d, TODAY); if (n<=0) return 'اليوم'; if (n===1) return 'أمس'; if (n===2) return 'قبل يومين'; if (n<=10) return 'قبل '+n+' أيام'; return 'قبل '+n+' يومًا'; }
 function renderFeed(){
-  $('feed').innerHTML = FEED.map(function(f){ var c=BY[f[0]]; return '<div class="feed-row" style="--tint:'+c.tint+';--tint-soft:'+c.soft+'"><i>'+esc(c.name.charAt(0))+'</i><div>'+esc(f[1])+'<small>'+esc(c.name)+' · '+esc(f[2])+'</small></div></div>'; }).join('');
+  $('feed').innerHTML = FEED.map(function(f){ var c=BY[f.c]; return '<div class="feed-row" style="--tint:'+c.tint+';--tint-soft:'+c.soft+'"><i>'+icon(c)+'</i><div>'+esc(LANG==='en'?f.te:f.t)+'<small>'+esc(c.name)+' · '+fd(f.d)+' · '+ago(f.d)+'</small></div></div>'; }).join('') +
+    '<div class="feed-note">آخر تحديث لصفحات المشاريع في نوشن: '+fd(SYNC)+'</div>';
 }
 document.querySelector('.aside-tabs').addEventListener('click', function(e){
   var b = e.target.closest('[data-at]'); if (!b) return;
@@ -1465,37 +1852,49 @@ document.querySelector('.aside-tabs').addEventListener('click', function(e){
 
 /* ---------- projects page ---------- */
 function renderProjects(){
-  var F = [['all','الكل'],['ok','على المسار'],['warn','تحتاج متابعة'],['late','متأخر']];
+  var F = [['all','الكل'],['ok','على المسار'],['warn','تحتاج متابعة'],['late','متأخر'],['closing','في الإغلاق']];
   $('pFilter').innerHTML = F.map(function(f){ var n = f[0]==='all' ? CLIENTS.length : CLIENTS.filter(function(c){return c.status===f[0];}).length; return '<button type="button" data-pf="'+f[0]+'" aria-pressed="'+(S.pf===f[0])+'">'+f[1]+'<em>'+n+'</em></button>'; }).join('');
   var list = CLIENTS.filter(function(c){ return S.pf==='all' || c.status===S.pf; });
   $('pgrid').innerHTML = list.map(function(c){
     var br = BRAND[c.id] || {c:c.tint};
-    return '<button type="button" class="folder" data-id="'+c.id+'" aria-label="افتح '+esc(c.name)+' في السبورة" style="--b:'+br.c+'">'+
+    return '<button type="button" class="folder" data-id="'+c.id+'" aria-label="افتح ملف '+esc(c.name)+'" style="--b:'+br.c+'">'+
       '<span class="f-tab"></span><span class="f-back"></span>'+
       '<span class="f-paper p1"></span><span class="f-paper p2"></span><span class="f-paper p3"></span>'+
       '<span class="f-front"><span class="f-top"><span class="f-name">'+esc(c.name)+'</span><span class="f-ico">'+icon(c)+'</span></span>'+
-      '<span class="f-sub">'+esc(c.services.join(' · '))+'</span>'+
-      '<span class="f-date">'+PHASES[c.phase-1]+' · التسليم القادم '+c.due.getDate()+' '+MONTHS[c.due.getMonth()]+'</span></span></button>';
+      '<span class="f-sub">'+esc(tx(c,'full'))+'</span>'+
+      '<span class="f-date">'+esc(c.code)+' · '+PHASES[c.phase-1]+' · '+STATUS[c.status].t+'</span></span></button>';
   }).join('');
 }
 $('pFilter').addEventListener('click', function(e){ var b=e.target.closest('[data-pf]'); if(b){ S.pf=b.dataset.pf; renderProjects(); } });
-$('pgrid').addEventListener('click', function(e){ var a=e.target.closest('.folder'); if(a) openClient(a.dataset.id); });
-$('pgrid').addEventListener('keydown', function(e){ if ((e.key==='Enter'||e.key===' ') && e.target.classList.contains('proj')){ e.preventDefault(); openClient(e.target.dataset.id); } });
+$('pgrid').addEventListener('click', function(e){ var a=e.target.closest('.folder'); if(a) openProject(a.dataset.id); });
 
-/* ---------- tasks page ---------- */
+/* ---------- tasks page: the phase path ---------- */
+var KCOL = ['#B9B6C6','#D9C9B6','#E2BEBA','#E59758','#1A1833'];
 function renderKanban(){
-  $('tv-board').innerHTML = KANBAN.map(function(col){
-    return '<div class="kcol"><div class="kcol-head" style="--c:'+col.c+'"><i></i>'+col.name+'<em>'+col.items.length+'</em></div>'+
-      col.items.map(function(k){ var c=BY[k.c]; return '<article class="kt" style="--tint:'+c.tint+'"><small><i></i>'+esc(c.name)+'</small><p>'+esc(k.t)+'</p><div class="meta"><span>'+esc(k.due)+'</span><span class="pill p-done" style="font-weight:400">'+esc(k.who)+'</span></div></article>'; }).join('')+'</div>';
+  $('tv-board').innerHTML = PHASES.map(function(name,i){
+    var k = i+1, items;
+    if (k===1){
+      items = OPPS.map(function(o){ return '<article class="kt opp"><small><i style="--tint:#7A5BB0"></i>'+esc(o.stage)+(o.val?' · '+nf(o.val):'')+'</small><p>'+esc(LANG==='en'?o.e:o.t)+'</p><div class="meta"><span>'+esc(LANG==='en'?o.ne:o.note)+'</span></div></article>'; });
+      items.push('<div class="k-more">+ '+OPP_IDEAS+' أفكار · '+OPP_LOST+' متوقفة</div>');
+    } else {
+      items = KANBAN_ITEMS.filter(function(x){ return x.ph===k; }).map(function(x){ var c=BY[x.c], late = x.due && x.due<TODAY; return '<article class="kt" style="--tint:'+c.tint+'"><small><i></i>'+esc(c.name)+'</small><p>'+esc(LANG==='en'?x.e:x.t)+'</p><div class="meta"><span'+(late?' class="late"':'')+'>'+(x.due?fd(x.due):'بدون موعد')+'</span><span class="pill p-done" style="font-weight:400">'+esc(x.who)+'</span></div></article>'; });
+    }
+    var cnt = k===1 ? OPPS.length : items.length;
+    return '<div class="kcol"><div class="kcol-head" style="--c:'+KCOL[i]+'"><i></i>'+name+'<em>'+cnt+'</em></div><div class="kcol-sub">'+PHASE_DEF[i]+'</div>'+items.join('')+'</div>';
   }).join('');
 }
 function renderTimeline(){
-  var start = new Date(2026,10,15), days = '', wk = '';
-  for (var i=0;i<7;i++){ var d=new Date(start); d.setDate(start.getDate()+i); days += '<div class="'+(sameDay(d,TODAY)?'today':'')+'">'+d.getDate()+'<small>'+WD[d.getDay()]+'</small></div>'; if (d.getDay()===5||d.getDay()===6) wk += '<span class="wk" style="grid-column:'+(i+1)+'"></span>'; }
-  var bars = TL.map(function(b,r){ var c=BY[b.c]; return '<div class="tl-bar" style="grid-row:'+(r+1)+';grid-column:'+(b.s+1)+' / '+(b.e+2)+';--bg:'+b.bg+';--fg:'+b.fg+';--tint:'+c.tint+'" title="'+esc(b.t)+' · '+esc(c.name)+'"><i>'+esc(c.name.charAt(0))+'</i>'+esc(b.t)+'</div>'; }).join('');
-  var todayIdx = daysBetween(start, TODAY);
-  var now = '<span class="tl-now" style="right:calc('+((todayIdx+0.5)/7*100)+'% - 1px)"></span>';
-  $('tlInner').innerHTML = '<div class="tl-days">'+days+'</div><div class="tl-body">'+wk+bars+now+'</div>';
+  var s0 = new Date(2026,2,1), months = 17, cols = '', heads = '';
+  for (var i=0;i<months;i++){ var d = new Date(2026,2+i,1); heads += '<div class="'+(d.getMonth()===TODAY.getMonth()&&d.getFullYear()===TODAY.getFullYear()?'today':'')+'">'+MONTHS[d.getMonth()]+'<small>'+d.getFullYear()+'</small></div>'; }
+  var span = daysBetween(s0, new Date(2026,2+months,1));
+  function pos(d){ return Math.max(0, Math.min(100, daysBetween(s0,d)/span*100)); }
+  var rows = CLIENTS.slice().sort(function(a,b){ return a.start-b.start; });
+  var bars = rows.map(function(c,r){
+    var a = pos(c.start), b = pos(c.end), br = BRAND[c.id]||{c:c.tint};
+    return '<div class="tl-bar" style="top:'+(14+r*56+6)+'px;inset-inline-start:'+a.toFixed(2)+'%;width:'+(b-a).toFixed(2)+'%;--bg:'+br.c+';--fg:#fff;--tint:'+br.c+'" title="'+esc(c.name)+' · '+fd(c.start)+' – '+fd(c.end)+'"><i>'+icon(c)+'</i>'+esc(c.name)+'<span class="tl-ph">'+PHASES[c.phase-1]+'</span></div>';
+  }).join('');
+  var now = '<span class="tl-now" style="inset-inline-start:'+pos(TODAY).toFixed(2)+'%"></span>';
+  $('tlInner').innerHTML = '<div class="tl-days" style="grid-template-columns:repeat('+months+',minmax(0,1fr))">'+heads+'</div><div class="tl-body tl-gantt" style="height:'+(rows.length*56+28)+'px;background-size:calc(100% / '+months+') 100%">'+bars+now+'</div>';
 }
 Array.prototype.forEach.call(document.querySelectorAll('[data-tv]'), function(b){
   b.addEventListener('click', function(){
@@ -1505,33 +1904,43 @@ Array.prototype.forEach.call(document.querySelectorAll('[data-tv]'), function(b)
   });
 });
 
-/* ---------- performance ---------- */
+/* ---------- performance (portfolio numbers from Notion) ---------- */
+function money(n){ return n>=1e6 ? (n/1e6).toFixed(2).replace(/\.?0+$/,'')+' مليون' : nf(n); }
+function payTotals(){
+  var t = {total:0, due:0, dueN:0, inv:0, later:0};
+  CLIENTS.forEach(function(c){ t.total += c.value; c.pay.forEach(function(p){ var s = payState(p); if (s==='due'){ t.due += p.amt; t.dueN++; } else if (s==='inv') t.inv += p.amt; else if (s==='later') t.later += p.amt; }); });
+  return t;
+}
 function renderPerf(){
-  var top = [
-    ['التسليم في الموعد','#FCF0E5','#B4652A',I.send,'هذا الشهر','86%',86,'#E59758','الهدف 90%'],
-    ['اعتماد الخطط الشهرية','#F6EEF2','#5F294A',I.doc,'قبل بداية الشهر','4 / 7',57,'#5F294A','الهدف 7 من 7'],
-    ['التقارير الشهرية','#E6F3EC','#2F8A63',I.ok,'لكل عقد مستمر','5 / 6',83,'#2F8A63','الهدف 6 من 6']
-  ];
-  var h = top.map(function(t){
-    return '<div class="stat s4"><div class="stat-top"><span class="si" style="--bg:'+t[1]+';--fg:'+t[2]+'">'+t[3]+'</span>'+t[0]+'<a>'+t[8]+'</a></div><div class="stat-mid"><span class="muted" style="color:var(--muted)">'+t[4]+'</span><b>'+t[5]+'</b></div><div class="bar" style="height:7px"><i style="width:'+t[6]+'%;--c:'+t[7]+'"></i></div></div>';
-  }).join('');
-  var nums = [['رضا العملاء','4.4','من 5 · الهدف 4.5','up','+0.2'],['متوسط جولات التعديل','2.3','الهدف جولتان أو أقل','down','+0.3'],['متوسط مدة اعتماد العميل','3.1 يوم','الهدف يومان','down','+0.6']];
-  h += nums.map(function(n){ return '<div class="stat s4"><div class="stat-top">'+n[0]+'</div><div class="big">'+n[1]+'</div><div style="display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)"><span class="trend '+n[3]+'">'+n[4]+'</span>'+n[2]+'</div></div>'; }).join('');
-  var load = [['إدارة الحسابات',80],['كتابة المحتوى',70],['التصميم',92],['المونتاج والإخراج',112],['التصوير',45]];
-  h += '<div class="stat s7"><div class="stat-top" style="margin-bottom:10px">عبء العمل على الفريق<a>من الطاقة الأسبوعية</a></div>'+
-    load.map(function(l){ var col = l[1]>100?'#B3261E':(l[1]>=85?'#E59758':'#1A1833'); return '<div class="lrow"><span>'+l[0]+'</span><div class="bar"><i style="width:'+Math.min(l[1],100)+'%;--c:'+col+'"></i></div><b>'+l[1]+'%</b></div>'; }).join('')+
-    '<p style="margin:10px 0 0;font-size:12px;color:var(--muted)">فوق 100% يعني أن المهام أكثر من طاقة الفريق هذا الأسبوع.</p></div>';
-  h += '<div class="stat s5"><div class="stat-top" style="margin-bottom:10px">الإنجاز حسب العميل</div>'+
+  var T = payTotals(), views = CLIENTS.reduce(function(a,c){ return a+c.views; },0);
+  var O = {pub:0,ok:0,wait:0,prod:0,plan:0}; CLIENTS.forEach(function(c){ for (var k in O) O[k]+=c.out[k]; });
+  var OT = O.pub+O.ok+O.wait+O.prod+O.plan;
+  var h = '';
+  h += '<div class="stat s4"><div class="stat-top"><span class="si" style="--bg:#EFEEF5;--fg:#1A1833">'+I.doc+'</span>قيمة العقود القائمة<a>7 عقود</a></div><div class="big">'+nf(T.total)+'<small> ريال</small></div><div class="muted-s">نورة الملاحي وفتاة العشرين قبل الضريبة</div></div>';
+  h += '<div class="stat s4"><div class="stat-top"><span class="si" style="--bg:#FCF0E5;--fg:#B4652A">'+I.clock+'</span>دفعات مستحقة غير مؤكدة الاستلام<a>'+T.dueN+' دفعة</a></div><div class="big">'+nf(T.due)+'<small> ريال</small></div><div class="muted-s">لا يوجد في نوشن ما يثبت استلام أي دفعة · مفوتر: '+nf(T.inv)+'</div></div>';
+  h += '<div class="stat s4"><div class="stat-top"><span class="si" style="--bg:#E6F3EC;--fg:#2F8A63">'+I.up+'</span>المشاهدات المرصودة<a>4 مشاريع</a></div><div class="big">'+money(views)+'</div><div class="muted-s">الراجحي 16.1 مليون · الضويان 5.45 مليون</div></div>';
+  var seg = [['pub','منشور ومرصود','#2F8A63'],['ok','معتمد','#1A1833'],['wait','بانتظار الاعتماد','#E59758'],['prod','قيد الإنتاج','#5F294A'],['plan','مخطط','#D8D4CC']];
+  h += '<div class="stat s7"><div class="stat-top" style="margin-bottom:12px">سجل المخرجات<a>'+OT+' مخرجًا في 7 مشاريع</a></div><div class="stack big-stack">'+seg.map(function(s){ return '<i style="flex:'+O[s[0]]+';--c:'+s[2]+'" title="'+s[1]+' '+O[s[0]]+'"></i>'; }).join('')+'</div>'+
+    '<div class="st-legend wide">'+seg.map(function(s){ return '<div><span><i style="--c:'+s[2]+'"></i>'+s[1]+'</span><b>'+O[s[0]]+'</b></div>'; }).join('')+'</div>'+
+    '<div class="lrows">'+CLIENTS.map(function(c){ var o=c.out; return '<div class="orow"><span>'+esc(c.name)+'</span><div class="stack">'+seg.map(function(s){ return '<i style="flex:'+o[s[0]]+';--c:'+s[2]+'"></i>'; }).join('')+'</div><b>'+c.outTotal+'</b></div>'; }).join('')+'</div></div>';
+  h += '<div class="stat s5"><div class="stat-top" style="margin-bottom:10px">المخرجات المسلّمة حسب المشروع<a>منشور + معتمد + بانتظار الاعتماد</a></div>'+
     CLIENTS.slice().sort(function(a,b){return b.pct-a.pct;}).map(function(c){ return '<div class="crow"><span class="tiny">'+logo(c)+'</span><div class="bar"><i style="width:'+c.pct+'%;--c:'+c.tint+'"></i></div><b>'+c.pct+'%</b></div>'; }).join('')+'</div>';
+  h += '<div class="stat s12"><div class="stat-top" style="margin-bottom:10px">الدفعات حسب المشروع<a>مستحقة · مفوترة · لم تستحق</a></div>'+
+    CLIENTS.map(function(c){ var due=0,inv=0,later=0; c.pay.forEach(function(p){ var s=payState(p); if(s==='due')due+=p.amt; else if(s==='inv')inv+=p.amt; else later+=p.amt; });
+      return '<div class="prow2"><span>'+esc(c.name)+'</span><div class="stack"><i style="flex:'+due+';--c:#E59758"></i><i style="flex:'+inv+';--c:#5F294A"></i><i style="flex:'+later+';--c:#D8D4CC"></i></div><b>'+nf(c.value)+'</b></div>'; }).join('')+'</div>';
   $('perf').innerHTML = h;
 }
 
-/* ---------- goals ---------- */
+/* ---------- goals: indicators from the project tree ---------- */
 function renderGoals(){
-  $('okrs').innerHTML = OKRS.map(function(o,n){
-    var avg = Math.round(o.krs.reduce(function(a,k){return a+k[2];},0)/o.krs.length), C = 2*Math.PI*28, off = C*(1-avg/100);
-    return '<div class="okr"><div class="okr-h"><div class="ringbox"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><circle cx="33" cy="33" r="28" fill="none" stroke="#EFEDE9" stroke-width="6"/><circle cx="33" cy="33" r="28" fill="none" stroke="#E59758" stroke-width="6" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'"/></svg><b>'+avg+'%</b></div><div><small>الهدف '+(n+1)+'</small><p>'+o.t+'</p></div></div><div>'+
-      o.krs.map(function(k){ var col = k[2]>=85?'#2F8A63':(k[2]>=60?'#E59758':'#B3261E'); return '<div class="kr"><div class="kr-t"><span>'+k[0]+'</span><b>'+k[1]+'</b></div><div class="bar" style="height:6px"><i style="width:'+k[2]+'%;--c:'+col+'"></i></div></div>'; }).join('')+'</div></div>';
+  $('okrs').innerHTML = CLIENTS.map(function(c){
+    var root = c.tree[0], krs = c.tree.filter(function(n){ return n.l>1 && n.t; });
+    var main = root.t && root.a!=null ? Math.round(root.a/root.t*100) : (c.pct);
+    var shown = Math.min(main,100), C = 2*Math.PI*28, off = C*(1-shown/100);
+    return '<div class="okr"><div class="okr-h"><div class="ringbox"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><circle cx="33" cy="33" r="28" fill="none" stroke="#EFEDE9" stroke-width="6"/><circle cx="33" cy="33" r="28" fill="none" stroke="'+(main>=100?'#2F8A63':'#E59758')+'" stroke-width="6" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'"/></svg><b>'+main+'%</b></div><div><small>'+esc(c.name)+' · '+esc(c.code)+'</small><p>'+esc(tn(root))+'</p><span class="okr-sub">'+(root.t?nf(root.a||0)+' من '+nf(root.t)+' '+esc(LANG==='en'?root.ne:root.note):esc(LANG==='en'?root.ne:root.note)||'—')+'</span></div></div><div>'+
+      (krs.length ? krs.map(function(k){ var p = k.a!=null ? Math.round(k.a/k.t*100) : 0, col = p>=85?'#2F8A63':(p>=40?'#E59758':'#B3261E');
+        return '<div class="kr"><div class="kr-t"><span>'+esc(tn(k))+'</span><b>'+(k.a!=null?nf(k.a):'غير مرصود')+' من '+nf(k.t)+'</b></div><div class="bar" style="height:6px"><i style="width:'+Math.min(p,100)+'%;--c:'+col+'"></i></div></div>'; }).join('')
+      : '<div class="kr"><div class="kr-t"><span>'+esc(LANG==='en'?root.ne:root.note)+'</span></div></div>')+'</div></div>';
   }).join('');
 }
 
@@ -1614,7 +2023,7 @@ function updateNote(){
 }
 
 /* ---------- routing ---------- */
-var NAMES = {overview:'نظرة عامة', projects:'المشاريع', tasks:'المهام', calendar:'التقويم', team:'الفريق', performance:'الأداء', goals:'الأهداف', logos:'شعارات العملاء'};
+var NAMES = {overview:'نظرة عامة', projects:'المشاريع', tasks:'مسار العمل', calendar:'التقويم', team:'الفريق', performance:'الأداء', goals:'الأهداف', logos:'شعارات العملاء'};
 function route(){
   var p = (location.hash||'#overview').slice(1); if (!NAMES[p]) p = 'overview';
   S.page = p;
@@ -1635,48 +2044,48 @@ route(); renderBoard(false);
 /* ---------- bento overview tiles ---------- */
 function weekStart(){ var d = new Date(TODAY); d.setDate(TODAY.getDate()-TODAY.getDay()); return d; }
 function renderTiles(){
-  // nearest delivery
-  var up = CLIENTS.filter(function(c){ return c.due >= TODAY; }).sort(function(a,b){ return a.due-b.due; });
-  var n = up[0], dd = daysBetween(TODAY, n.due);
-  $('tNext').innerHTML = '<span class="lbl">أقرب تسليم</span><span class="num">'+(dd===0?'اليوم':dd)+(dd>0?'<small>'+(dd===1?'يوم':(dd===2?'يومان':'أيام'))+'</small>':'')+'</span>'+
-    '<span class="what">'+esc(n.next)+'</span><span class="who">'+icon(n)+esc(n.name)+' · '+n.due.getDate()+' '+MONTHS[n.due.getMonth()]+'</span>';
+  // nearest upcoming date (deliverable, payment or contract end)
+  var up = EVENTS.filter(function(x){ return x.d >= TODAY && x.k!=='اجتماع'; });
+  var n = up[0];
+  if (n){ var c0 = BY[n.c], dd = daysBetween(TODAY, n.d);
+    $('tNext').innerHTML = '<span class="lbl">أقرب موعد</span><span class="num">'+(dd===0?'اليوم':dd)+(dd>0?'<small>'+(dd===1?'يوم':(dd===2?'يومان':(dd<=10?'أيام':'يومًا')))+'</small>':'')+'</span>'+
+      '<span class="what">'+esc(evTitle(n))+'</span><span class="who">'+icon(c0)+esc(c0.name)+' · '+fd(n.d)+'</span>';
+  }
   // pulse
-  var ws = weekStart(), we = new Date(ws); we.setDate(ws.getDate()+6);
-  var wk = CLIENTS.filter(function(c){ return c.due >= ws && c.due <= we; });
-  var late = CLIENTS.filter(function(c){ return c.status==='late'; }).length, warn = CLIENTS.filter(function(c){ return c.status==='warn'; }).length;
-  var C = 2*Math.PI*38, on = 86;
-  $('tPulse').innerHTML = '<div class="tile-h"><b>نبض المحفظة</b><a href="#performance">الأداء ←</a></div><div class="pulse-body"><div class="pring"><svg width="92" height="92" viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="38" fill="none" stroke="#EFEDE9" stroke-width="8"/><circle cx="46" cy="46" r="38" fill="none" stroke="#2F8A63" stroke-width="8" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+(C*(1-on/100)).toFixed(1)+'"/></svg><div><b>'+on+'%</b></div></div>'+
-    '<div class="pstats"><div class="pstat"><span><i style="--c:#1A1833"></i>مشاريع نشطة</span><b>'+CLIENTS.length+'</b></div><div class="pstat"><span><i style="--c:#E59758"></i>تسليمات الأسبوع</span><b>'+wk.length+'</b></div><div class="pstat"><span><i style="--c:#B3261E"></i>متأخر</span><b>'+late+'</b></div></div></div>';
-  // today
-  var done = TASKS.filter(function(t){ return t.done; }).length;
-  var list = TASKS.slice().sort(function(a,b){ return a.done-b.done; });
-  $('tToday').innerHTML = '<div class="tile-h"><b>مهام اليوم</b><a href="#tasks">كل المهام ←</a></div>'+
+  var T = payTotals(), late = CLIENTS.filter(function(c){ return c.status==='late'; }).length;
+  var OD = CLIENTS.reduce(function(a,c){ return a+c.outDelivered; },0), OT = CLIENTS.reduce(function(a,c){ return a+c.outTotal; },0), on = Math.round(OD/OT*100);
+  var C = 2*Math.PI*38;
+  $('tPulse').innerHTML = '<div class="tile-h"><b>نبض المحفظة</b><a href="#performance">الأداء ←</a></div><div class="pulse-body"><div class="pring"><svg width="92" height="92" viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="38" fill="none" stroke="#EFEDE9" stroke-width="8"/><circle cx="46" cy="46" r="38" fill="none" stroke="#2F8A63" stroke-width="8" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+(C*(1-on/100)).toFixed(1)+'"/></svg><div><b>'+on+'%</b><small>مخرجات مسلّمة</small></div></div>'+
+    '<div class="pstats"><div class="pstat"><span><i style="--c:#1A1833"></i>قيمة العقود</span><b>'+money(T.total)+'</b></div><div class="pstat"><span><i style="--c:#E59758"></i>دفعات مستحقة</span><b>'+T.dueN+'</b></div><div class="pstat"><span><i style="--c:#B3261E"></i>متأخر</span><b>'+late+'</b></div></div></div>';
+  // follow-ups
+  var open = TASKS.filter(function(t){ return !t.done; }), done = TASKS.length-open.length;
+  var list = open.slice().sort(function(a,b){ return (a.due?a.due:9e15)-(b.due?b.due:9e15); }).slice(0,6);
+  $('tToday').innerHTML = '<div class="tile-h"><b>المتابعات المفتوحة</b><a href="#tasks">مسار العمل ←</a></div>'+
     '<div class="tt-prog"><span>'+done+' من '+TASKS.length+' منجزة</span><div class="bar"><i style="width:'+Math.round(done/TASKS.length*100)+'%;--c:#2F8A63"></i></div></div><div class="tt-list">'+
-    list.map(function(t){ var c = BY[t.c]; return '<div class="tt'+(t.done?' done':'')+'"><button type="button" class="check" data-t="'+t.id+'" aria-pressed="'+t.done+'" aria-label="'+(t.done?'إلغاء إنجاز':'إنجاز')+' '+esc(t.t)+'">'+I.check+'</button>'+icon(c)+'<span class="tx">'+esc(t.t)+'</span><span class="tm">'+esc(t.time)+'</span></div>'; }).join('')+'</div>';
+    list.map(function(t){ var c = BY[t.c], lt = t.due && t.due<TODAY; return '<div class="tt"><button type="button" class="check" data-t="'+t.id+'" aria-pressed="false" aria-label="إنجاز '+esc(LANG==='en'&&t.e?t.e:t.t)+'">'+I.check+'</button>'+icon(c)+'<span class="tx">'+esc(LANG==='en'&&t.e?t.e:t.t)+'</span><span class="tm'+(lt?' late':'')+'">'+(t.due?fd(t.due):'—')+'</span></div>'; }).join('')+'</div>';
   // status
-  var ok = CLIENTS.length-late-warn, tot = CLIENTS.length;
-  var attn = CLIENTS.filter(function(c){ return c.status!=='ok'; }).sort(function(a,b){ return (a.status==='late'?0:1)-(b.status==='late'?0:1); });
-  $('tStatus').innerHTML = '<div class="tile-h"><b>حالة المشاريع</b><small>'+tot+' مشاريع</small></div>'+
-    '<div class="stack"><i style="flex:'+ok+';--c:#2F8A63"></i><i style="flex:'+warn+';--c:#E59758"></i><i style="flex:'+late+';--c:#B3261E"></i></div>'+
-    '<div class="st-legend"><div><span><i style="--c:#2F8A63"></i>على المسار</span><b>'+ok+'</b></div><div><span><i style="--c:#E59758"></i>متابعة</span><b>'+warn+'</b></div><div><span><i style="--c:#B3261E"></i>متأخر</span><b>'+late+'</b></div></div>';
-  // phases
-  var cnt = [1,2,3,4].map(function(k){ return CLIENTS.filter(function(c){return c.phase===k;}).length; }), mx = Math.max.apply(null,cnt);
-  $('tPhases').innerHTML = '<div class="tile-h"><b>مراحل العمل</b><small>منهجية آماد</small></div><div class="phs">'+
+  var cnt = {ok:0,warn:0,late:0,closing:0}; CLIENTS.forEach(function(c){ cnt[c.status]++; });
+  var order = [['ok','#2F8A63','على المسار'],['warn','#E59758','متابعة'],['late','#B3261E','متأخر'],['closing','#5F294A','في الإغلاق']];
+  $('tStatus').innerHTML = '<div class="tile-h"><b>حالة المشاريع</b><small>'+CLIENTS.length+' مشاريع</small></div>'+
+    '<div class="stack">'+order.map(function(o){ return '<i style="flex:'+cnt[o[0]]+';--c:'+o[1]+'"></i>'; }).join('')+'</div>'+
+    '<div class="st-legend">'+order.map(function(o){ return '<div><span><i style="--c:'+o[1]+'"></i>'+o[2]+'</span><b>'+cnt[o[0]]+'</b></div>'; }).join('')+'</div>';
+  // phases (5)
+  var counts = PHASES.map(function(p,i){ return CLIENTS.filter(function(c){return c.phase===i+1;}).length; }), mx = Math.max.apply(null,counts);
+  $('tPhases').innerHTML = '<div class="tile-h"><b>مراحل العمل</b><small>نتواصل ← نقيس</small></div><div class="phs">'+
     PHASES.map(function(p,i){ var cs = CLIENTS.filter(function(c){ return c.phase===i+1; });
       return '<div class="ph-col'+(cs.length===mx?' now':'')+'"><span class="ph-name">'+p+'</span><div class="ph-stack">'+(cs.length?cs.map(function(c){ return '<button type="button" data-open="'+c.id+'" title="'+esc(c.name)+'" aria-label="'+esc(c.name)+'">'+icon(c)+'</button>'; }).join(''):'<span class="ph-empty">—</span>')+'</div></div>'; }).join('')+'</div>';
   // week
-  var days = '', items = [];
-  for (var i=0;i<7;i++){ var d = new Date(ws); d.setDate(ws.getDate()+i); var hits = CLIENTS.filter(function(c){ return sameDay(c.due,d); }); hits.forEach(function(c){ items.push([c,d]); });
-    days += '<div class="wkd'+(sameDay(d,TODAY)?' today':'')+(d.getDay()>=5?' off':'')+'">'+WD_S[d.getDay()]+'<b>'+d.getDate()+'</b>'+(hits.length?'<i style="--dot:'+STATUS[hits[0].status].dot+'"></i>':'<i style="--dot:transparent"></i>')+'</div>'; }
+  var ws = weekStart(), days = '', items = [];
+  for (var i=0;i<7;i++){ var d = new Date(ws); d.setDate(ws.getDate()+i); var hits = evOn(d).filter(function(x){ return x.k!=='اجتماع'; }); hits.forEach(function(x){ items.push(x); });
+    days += '<div class="wkd'+(sameDay(d,TODAY)?' today':'')+(d.getDay()>=5?' off':'')+'">'+WD_S[d.getDay()]+'<b>'+d.getDate()+'</b>'+(hits.length?'<i style="--dot:'+EV_COL[hits[0].k]+'"></i>':'<i style="--dot:transparent"></i>')+'</div>'; }
   $('tWeek').innerHTML = '<div class="tile-h"><b>هذا الأسبوع</b><a href="#calendar">التقويم ←</a></div><div class="wk-strip">'+days+'</div><div class="wk-list">'+
-    (items.length ? items.map(function(x){ return '<div class="wk-item">'+icon(x[0])+'<span>'+esc(x[0].next)+'</span><em>'+WD[x[1].getDay()]+'</em></div>'; }).join('') : '<div class="wk-item"><span style="color:var(--muted)">لا تسليمات هذا الأسبوع.</span></div>')+'</div>';
+    (items.length ? items.map(function(x){ return '<div class="wk-item">'+icon(BY[x.c])+'<span>'+esc(evTitle(x))+'</span><em>'+WD[x.d.getDay()]+'</em></div>'; }).join('') : '<div class="wk-item"><span style="color:var(--muted)">لا مواعيد هذا الأسبوع.</span></div>')+'</div>';
 }
 document.querySelector('.bov').addEventListener('click', function(e){
   var o = e.target.closest('[data-open]'); if (o){ openClient(o.dataset.open); return; }
   var b = e.target.closest('.t-today [data-t]'); if (!b) return;
   TASKS.forEach(function(t){ if (t.id===b.dataset.t) t.done = !t.done; });
-  try { var m={}; TASKS.forEach(function(t){ m[t.id]=t.done; }); localStorage.setItem('amaad-done', JSON.stringify(m)); } catch(err){}
-  renderTiles(); renderTasks();
+  saveDone(); renderTiles(); renderTasks();
 });
 renderTiles();
 
@@ -1693,15 +2102,82 @@ function renderTeam(){
   function ct(kind,href,label){ return '<a class="ct'+(href?'':' off')+'" '+(href?'href="'+href+'" target="_blank" rel="noopener"':'')+' title="'+label+(href?'':' · لم يُضف بعد')+'" aria-label="'+label+'">'+IC[kind]+'</a>'; }
   $('teamGrid').innerHTML=TEAM.map(function(m){
     var ph=(m.phone||'').replace(/\D/g,'');
+    var pj = m.p && m.p.length ? '<div class="m-proj">'+m.p.map(function(id){ var c=BY[id]; return '<button type="button" data-proj="'+id+'" title="'+esc(c.name)+'">'+icon(c)+'</button>'; }).join('')+'</div>' : '<div class="m-proj none">—</div>';
     return '<div class="member"><div class="m-top"><span class="m-dot" title="متاح"></span><span>•••</span></div>'+av(m)+
-      '<div class="who"><b>'+esc(m.n)+'</b><span class="m-role'+(m.role?'':' m-na')+'">'+esc(m.role||'الدور: يُحدد')+'</span></div>'+
+      '<div class="who"><b>'+esc(m.n)+'</b><span class="m-role'+(m.role?'':' m-na')+'">'+esc(m.role||'الدور: يُحدد')+'</span></div>'+pj+
       '<div class="contacts">'+ct('mail',m.email?'mailto:'+m.email:'','البريد')+ct('wa',ph?'https://wa.me/'+ph:'','واتساب')+ct('call',ph?'tel:+'+ph:'','اتصال')+'</div></div>';
   }).join('');
+  $('teamGrid').onclick = function(e){ var b = e.target.closest('[data-proj]'); if (b) openProject(b.dataset.proj); };
   document.querySelectorAll('#teamView button').forEach(function(b){ b.onclick=function(){
     document.querySelectorAll('#teamView button').forEach(function(x){x.classList.toggle('on',x===b);});
     $('teamGrid').classList.toggle('list',b.dataset.v==='list'); }; });
 }
 renderTeam();
+
+/* ---------- project file (ملف المشروع) ---------- */
+var PF = {id:null, tab:'over'};
+var ST_GLYPH = {ok:'✓', wait:'…', warn:'!', none:'·', done:'✓', run:'…', todo:'·'};
+var NODE_ST = {done:['مكتمل','p-ok'], run:['جاري','p-warn'], wait:['بانتظار الاعتماد','p-done'], todo:['لم يبدأ','p-mute'], warn:['يحتاج تأكيد','p-late']};
+function openProject(id){
+  PF.id = id; PF.tab = 'over'; S.pf_open = true;
+  renderPF(); $('pf').hidden = false; document.body.classList.add('pf-on');
+  setTimeout(function(){ $('pf').classList.add('on'); $('pfClose').focus(); }, 10);
+}
+function closePF(){ $('pf').classList.remove('on'); document.body.classList.remove('pf-on'); S.pf_open = false; setTimeout(function(){ $('pf').hidden = true; }, 250); }
+function renderPF(){
+  var c = BY[PF.id], br = BRAND[c.id] || {c:c.tint};
+  var T = {due:0,inv:0,later:0,dueN:0}; c.pay.forEach(function(p){ var s=payState(p); T[s]=(T[s]||0)+p.amt; if (s==='due') T.dueN++; });
+  var ms = MEETINGS.filter(function(m){ return m.c===c.id; });
+  var head = '<div class="pf-head" style="--b:'+br.c+'"><span class="pf-ico">'+icon(c)+'</span><div class="pf-t"><small><span class="code">'+esc(c.code)+'</span> · '+esc(c.desc)+'</small><h2>'+esc(c.name)+'</h2><p>'+esc(tx(c,'full'))+'</p></div>'+pill(c.status)+'<button type="button" class="circle" id="pfClose" aria-label="إغلاق">'+I.x+'</button></div>';
+  var track = '<div class="pf-track">'+PHASES.map(function(p,i){ var k=i+1, st=c.ph[i][0], line = LANG==='en' ? c.e.ph[i] : c.ph[i][1];
+    return '<div class="pf-step '+stepCls(c,k)+' s-'+st+'"><div class="pf-sh"><i>'+ST_GLYPH[st]+'</i><b>'+p+'</b></div><span>'+esc(line)+'</span></div>'; }).join('')+'</div>';
+  var tabs = [['over','نظرة'],['tree','الشجرة'],['pay','الدفعات'],['out','المخرجات'],['meet','المحاضر'],['conf','يحتاج تأكيد']];
+  var tabsH = '<div class="pf-tabs" role="tablist">'+tabs.map(function(t){ var n = t[0]==='meet'?ms.length:(t[0]==='conf'?c.confirm.length:(t[0]==='pay'?c.pay.length:(t[0]==='out'?c.outTotal:''))); return '<button type="button" role="tab" data-pft="'+t[0]+'" aria-selected="'+(PF.tab===t[0])+'">'+t[1]+(n!==''?'<em>'+n+'</em>':'')+'</button>'; }).join('')+'</div>';
+  var body = '';
+  if (PF.tab==='over'){
+    body = '<div class="pf-where"><span>وين وصلنا</span><p>'+esc(tx(c,'where'))+'</p><small>آخر تحديث في نوشن: '+fd(SYNC)+'</small></div>'+
+      '<div class="pf-facts">'+
+        fact('القيمة', nf(c.value)+' ريال', tx(c,'vat'))+
+        fact('المدة', fd(c.start)+' ← '+fd(c.end), remaining(c.end)==='اليوم'?'':(c.end<TODAY?'انتهت المدة':'باقي '+remaining(c.end)))+
+        fact('التسليم القادم', tx(c,'next'), fd(c.due)+' · '+remaining(c.due))+
+        fact('المخرجات المسلّمة', c.outDelivered+' من '+c.outTotal, c.pct+'%')+
+        fact('المشاهدات المرصودة', c.views?nf(c.views):'لم تُرصد', '')+
+        fact('دفعات مستحقة', nf(T.due)+' ريال', T.dueN+' دفعة · الاستلام غير مؤكد')+
+        fact('مدير المشروع', c.lead, '')+
+        fact('جهة العميل', tx(c,'client'), '')+
+      '</div>'+
+      '<div class="pf-links"><a href="'+c.notion+'" target="_blank" rel="noopener">'+I.doc+'صفحة المشروع في نوشن</a><a href="'+c.drive+'" target="_blank" rel="noopener">'+I.folder+'مجلد الدرايف</a></div>';
+  } else if (PF.tab==='tree'){
+    body = '<div class="pf-legend">المشروع ← مسار ← برنامج ← مبادرة ← مخرج</div><div class="tree">'+c.tree.map(function(n){
+      var p = (n.t && n.a!=null) ? Math.round(n.a/n.t*100) : null, lv = ['','مسار','برنامج','مبادرة'][n.l];
+      var val = n.t ? (n.a!=null?nf(n.a):'—')+' من '+nf(n.t) : (n.a!=null?nf(n.a):'');
+      return '<div class="tn l'+n.l+'"><div class="tn-h"><span class="tn-lv">'+lv+'</span><b>'+esc(tn(n))+'</b><span class="pill '+NODE_ST[n.s][1]+'">'+NODE_ST[n.s][0]+'</span></div>'+
+        '<div class="tn-m"><span>'+esc(LANG==='en'?n.ne:n.note)+'</span>'+(val?'<b>'+val+'</b>':'')+'</div>'+
+        (p!=null?'<div class="bar"><i style="width:'+Math.min(p,100)+'%;--c:'+(p>=100?'#2F8A63':'#E59758')+'"></i></div>':'')+'</div>';
+    }).join('')+'</div>';
+  } else if (PF.tab==='pay'){
+    body = '<div class="pf-sum"><div><span>القيمة</span><b>'+nf(c.value)+'</b></div><div><span>مستحقة</span><b>'+nf(T.due)+'</b></div><div><span>مفوترة</span><b>'+nf(T.inv||0)+'</b></div><div><span>لم تستحق</span><b>'+nf(T.later||0)+'</b></div></div>'+
+      '<div class="pf-list">'+c.pay.map(function(p){ var s=payState(p); return '<div class="pf-row"><span class="pr-n">'+esc(LANG==='en'?p.e:p.n)+'</span><span class="pr-d">'+fd(p.d)+'</span><b>'+nf(p.amt)+'</b><span class="pill '+PAY_ST[s][1]+'">'+PAY_ST[s][0]+'</span></div>'; }).join('')+'</div>'+
+      '<p class="pf-note">لا يوجد في نوشن ما يثبت استلام أي دفعة — الاستلام بانتظار تأكيد الفريق.</p>';
+  } else if (PF.tab==='out'){
+    var seg = [['pub','منشور ومرصود','#2F8A63'],['ok','معتمد','#1A1833'],['wait','بانتظار الاعتماد','#E59758'],['prod','قيد الإنتاج','#5F294A'],['plan','مخطط','#D8D4CC']];
+    body = '<div class="pf-big"><b>'+c.outDelivered+'<small> / '+c.outTotal+'</small></b><span>مخرج مسلَّم من سجل المخرجات</span></div><div class="stack big-stack">'+seg.map(function(s){ return '<i style="flex:'+c.out[s[0]]+';--c:'+s[2]+'"></i>'; }).join('')+'</div>'+
+      '<div class="pf-list">'+seg.map(function(s){ return '<div class="pf-row"><span class="pr-n"><i class="sw" style="--c:'+s[2]+'"></i>'+s[1]+'</span><b>'+c.out[s[0]]+'</b></div>'; }).join('')+'</div>'+
+      (c.views?'<p class="pf-note">المشاهدات المرصودة في السجل: '+nf(c.views)+'</p>':'');
+  } else if (PF.tab==='meet'){
+    body = ms.length ? '<div class="pf-meet">'+ms.map(function(m){ return '<div class="mt"><div class="mt-d"><b>'+m.d.getDate()+'</b><span>'+MONTHS[m.d.getMonth()]+'</span></div><div class="mt-b"><div class="mt-h"><b>'+esc(LANG==='en'?m.e.t:m.t)+'</b><span class="chip">'+m.type+' · '+m.ph+'</span></div><p>'+esc(LANG==='en'?m.e.dec:m.dec)+'</p>'+(m.nx?'<small>التالي: '+esc(LANG==='en'?m.e.nx:m.nx)+'</small>':'')+'</div></div>'; }).join('')+'</div>' : '<div class="empty">لا توجد محاضر مسجلة.</div>';
+  } else {
+    body = '<div class="pf-conf">'+c.confirm.map(function(x,i){ return '<label class="cf"><input type="checkbox" disabled><span>'+esc(LANG==='en'?c.e.confirm[i]:x)+'</span></label>'; }).join('')+'</div><p class="pf-note">من قسم «⚠️ يحتاج تأكيد من الفريق» في صفحة المشروع بنوشن.</p>';
+  }
+  $('pfIn').innerHTML = head + track + tabsH + '<div class="pf-body">'+body+'</div>';
+  $('pfClose').onclick = closePF;
+}
+function fact(l,v,s){ return '<div class="fact2"><span>'+l+'</span><b>'+esc(v)+'</b>'+(s?'<small>'+esc(s)+'</small>':'')+'</div>'; }
+$('pf').addEventListener('click', function(e){
+  if (e.target === $('pf')) { closePF(); return; }
+  var t = e.target.closest('[data-pft]'); if (t){ PF.tab = t.dataset.pft; renderPF(); }
+});
+document.addEventListener('keydown', function(e){ if (e.key==='Escape' && S.pf_open) closePF(); });
 
 (function(){
   var lb=$('langBtn'); lb.textContent = LANG==='en' ? 'العربية' : 'English';
